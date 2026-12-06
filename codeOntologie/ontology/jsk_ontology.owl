@@ -1,0 +1,1794 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:foaf="http://xmlns.com/foaf/0.1/"
+   xmlns:jsk="http://www.ummto.dz/ontologies/2026/jsk-football#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:schema="http://schema.org/"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#Poste">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:subClassOf rdf:nodeID="N78ac0a82d6f44f818ec89578f32f99ad"/>
+    <rdfs:subClassOf rdf:nodeID="Nd401d78edd8a4dcc8f1fedd234af5137"/>
+    <rdfs:label xml:lang="fr">Poste</rdfs:label>
+    <rdfs:label xml:lang="en">Position</rdfs:label>
+    <rdfs:comment xml:lang="fr">Rôle tactique occupé sur le terrain (GB, DEF, MIL, ATT).</rdfs:comment>
+    <owl:disjointWith rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Stade"/>
+    <owl:disjointWith rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Competition"/>
+    <owl:disjointWith rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match"/>
+    <owl:disjointWith rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#EvenementDeMatch"/>
+    <owl:disjointWith rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Indisponibilite"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#nomStade">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Stade"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="fr">nom du stade</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#Competition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:subClassOf rdf:nodeID="N79a3af5ecb5946938b70b23f76104e09"/>
+    <rdfs:subClassOf rdf:nodeID="N6eba68520b6841789ac1c4b0245403e0"/>
+    <rdfs:label xml:lang="fr">Compétition</rdfs:label>
+    <rdfs:label xml:lang="en">Competition</rdfs:label>
+    <rdfs:comment xml:lang="fr">Épreuve officielle (Championnat ou Coupe).</rdfs:comment>
+    <owl:disjointWith rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match"/>
+    <owl:disjointWith rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#EvenementDeMatch"/>
+    <owl:disjointWith rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Indisponibilite"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#accueilleMatch">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Stade"/>
+    <rdfs:range rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match"/>
+    <rdfs:label xml:lang="fr">accueille match</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#Blessure_Historique_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Blessure"/>
+    <rdfs:label xml:lang="fr">Entorse cheville clôturée de Redouane Berkane</rdfs:label>
+    <jsk:dateDebutIndispo rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-01-05T00:00:00+00:00</jsk:dateDebutIndispo>
+    <jsk:dateFinIndispo rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-01-15T23:59:59+00:00</jsk:dateFinIndispo>
+    <jsk:statutDateFin rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Confirmee</jsk:statutDateFin>
+    <jsk:statutSuivi rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Clôturée</jsk:statutSuivi>
+    <jsk:estActive rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</jsk:estActive>
+    <jsk:typeBlessure rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Entorse</jsk:typeBlessure>
+    <jsk:gravite rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Légère</jsk:gravite>
+    <jsk:affecteJoueur rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur_3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#Blessure_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Blessure"/>
+    <rdfs:label xml:lang="fr">Blessure musculaire d'Alexis Guendouz</rdfs:label>
+    <jsk:dateDebutIndispo rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-03-02T00:00:00+00:00</jsk:dateDebutIndispo>
+    <jsk:dateFinIndispo rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-03-23T23:59:59+00:00</jsk:dateFinIndispo>
+    <jsk:statutDateFin rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Estimee</jsk:statutDateFin>
+    <jsk:statutSuivi rdf:datatype="http://www.w3.org/2001/XMLSchema#string">En soins</jsk:statutSuivi>
+    <jsk:estActive rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</jsk:estActive>
+    <jsk:typeBlessure rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Musculaire</jsk:typeBlessure>
+    <jsk:gravite rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Modérée</jsk:gravite>
+    <jsk:affecteJoueur rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur_2"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc15fcce535944caf972812d68773218d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#estActive"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#ClubAdverse_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Club"/>
+    <rdfs:label xml:lang="fr">MC Alger</rdfs:label>
+    <jsk:nomClub rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mouloudia Club d'Alger</jsk:nomClub>
+    <schema:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MC Alger</schema:name>
+    <jsk:paysClub rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Algérie</jsk:paysClub>
+    <jsk:couleurs rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Rouge</jsk:couleurs>
+    <jsk:couleurs rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Vert</jsk:couleurs>
+    <owl:sameAs rdf:resource="http://dbpedia.org/resource/MC_Alger"/>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q1044640"/>
+    <jsk:possedeEquipe rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#EquipeSenior_MCA"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#Match">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:subClassOf rdf:resource="http://dbpedia.org/ontology/FootballMatch"/>
+    <rdfs:subClassOf rdf:nodeID="N94791d976b484197ad6a4412f9aa8b37"/>
+    <rdfs:subClassOf rdf:nodeID="N86c7f377b1b84824ae1ab641d1ec6394"/>
+    <rdfs:subClassOf rdf:nodeID="Ne58e282b6fe6479581b3d31492a82f19"/>
+    <rdfs:subClassOf rdf:nodeID="N4d6c12be2f4d42f3b15f2f597311ae9c"/>
+    <rdfs:subClassOf rdf:nodeID="N4103b6aad4ae45fcbdebb86066b1e80f"/>
+    <rdfs:subClassOf rdf:nodeID="Nbbaa4590cd1d4ca58b3cf7539f08fa1f"/>
+    <rdfs:subClassOf rdf:nodeID="Naec8306e9f9246c9a5d2100873b0c945"/>
+    <rdfs:subClassOf rdf:nodeID="N22c4303164cb46609078e14448a22d20"/>
+    <rdfs:subClassOf rdf:nodeID="N5d3e2f91313543cdb36f4e207b0c4f94"/>
+    <rdfs:label xml:lang="fr">Match</rdfs:label>
+    <rdfs:label xml:lang="en">Match</rdfs:label>
+    <rdfs:comment xml:lang="fr">Rencontre de football entre deux équipes distinctes.</rdfs:comment>
+    <owl:disjointWith rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#EvenementDeMatch"/>
+    <owl:disjointWith rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Indisponibilite"/>
+    <owl:equivalentClass rdf:nodeID="N92602f7f216c40d48fcbb7d998b3f0e4"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#aMarque">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur"/>
+    <rdfs:range rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#But"/>
+    <rdfs:label xml:lang="fr">a marqué</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9f6e6c63f26943b384d67dabc2514ebd">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#EquipeSenior_MCA"/>
+    <rdf:rest rdf:nodeID="Ndc77156fbb7e4babb03c573687ad609f"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#IndisponibiliteActive">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Indisponibilite"/>
+    <rdfs:label xml:lang="fr">Indisponibilité active</rdfs:label>
+    <rdfs:label xml:lang="en">Active Unavailability</rdfs:label>
+    <rdfs:comment xml:lang="fr">Indisponibilité marquée active à la date d'analyse (estActive = true), distincte du statut administratif (statutSuivi) et de la vérification d'intervalle sur un match donné.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="N35ad364c6bb249d89c29723e87124fc9"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#Equipe">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:subClassOf rdf:resource="http://schema.org/SportsTeam"/>
+    <rdfs:subClassOf rdf:nodeID="N300b86a070304ff5aad38d11c009877e"/>
+    <rdfs:subClassOf rdf:nodeID="N067f39abf1b84b9590bd000e5e62d815"/>
+    <rdfs:subClassOf rdf:nodeID="N77827d09d8e4401b94d612f3fb585520"/>
+    <rdfs:subClassOf rdf:nodeID="Nb4ceb3f0356c45bc941014ba60ed1afd"/>
+    <rdfs:subClassOf rdf:nodeID="Nc6bf5e3a9f2e4fa0985bde4b36ef904b"/>
+    <rdfs:label xml:lang="fr">Équipe</rdfs:label>
+    <rdfs:label xml:lang="en">Team</rdfs:label>
+    <rdfs:comment xml:lang="fr">Collectif sportif rattaché à un club (Seniors ou Jeunes).</rdfs:comment>
+    <owl:disjointWith rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Poste"/>
+    <owl:disjointWith rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Stade"/>
+    <owl:disjointWith rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Competition"/>
+    <owl:disjointWith rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match"/>
+    <owl:disjointWith rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#EvenementDeMatch"/>
+    <owl:disjointWith rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Indisponibilite"/>
+    <owl:equivalentClass rdf:nodeID="Nf3b63ea9b9fe418a93b0a7c4f69ad8f4"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#Carton">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#EvenementDeMatch"/>
+    <rdfs:subClassOf rdf:nodeID="Na984791001d94773a434aaba6fdf0f2f"/>
+    <rdfs:subClassOf rdf:nodeID="N98d1f1427e3247048b5b13d0d83b3312"/>
+    <rdfs:subClassOf rdf:nodeID="Naea8ab511fe54aa3a774cbbf35e7a7aa"/>
+    <rdfs:label xml:lang="fr">Carton</rdfs:label>
+    <rdfs:label xml:lang="en">Card</rdfs:label>
+    <rdfs:comment xml:lang="fr">Sanction disciplinaire (jaune ou rouge) infligée en match.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#piedFort">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="fr">pied fort</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#subitIndisponibilite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur"/>
+    <rdfs:range rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Indisponibilite"/>
+    <rdfs:label xml:lang="fr">subit indisponibilité</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N28816fe89d38432c98f78d6b085b0f57">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#seProduitDans"/>
+    <owl:someValuesFrom rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#Entraineur_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Entraineur"/>
+    <rdfs:label xml:lang="fr">Karim Belhocine</rdfs:label>
+    <jsk:nom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Belhocine</jsk:nom>
+    <jsk:prenom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Karim</jsk:prenom>
+    <foaf:familyName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Belhocine</foaf:familyName>
+    <foaf:givenName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Karim</foaf:givenName>
+    <jsk:dateNaissance rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1978-04-02T00:00:00+00:00</jsk:dateNaissance>
+    <jsk:nationalite rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Algérienne</jsk:nationalite>
+    <jsk:nationalite rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Française</jsk:nationalite>
+    <jsk:diplome rdf:datatype="http://www.w3.org/2001/XMLSchema#string">UEFA Pro</jsk:diplome>
+    <jsk:entraine rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#EquipeSenior_JSK"/>
+    <owl:sameAs rdf:resource="http://dbpedia.org/resource/Karim_Belhocine"/>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q2681117"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf3b63ea9b9fe418a93b0a7c4f69ad8f4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N2ff93bf05eab4da2a04c2183a7d8030b"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N592797afb13940338a3d11e5210e8e07">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Indisponibilite"/>
+    <rdf:rest rdf:nodeID="Ne1bf9292a8504d95a2e9166b15256517"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc0c3f6276dfc4e438bbb6cfe036a214d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#nomClub"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#ville">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Stade"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="fr">ville</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#entraine">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Entraineur"/>
+    <rdfs:range rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Equipe"/>
+    <owl:inverseOf rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#estEntraineePar"/>
+    <rdfs:label xml:lang="fr">entraîne</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0808d4b01fcd4505ad505c87bf64346a">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N16855396704e4f4298e5342183ab8816"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#EquipeSenior_JSK">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#EquipeSenior"/>
+    <rdfs:label xml:lang="fr">JSK Senior</rdfs:label>
+    <jsk:nomEquipe rdf:datatype="http://www.w3.org/2001/XMLSchema#string">JS Kabylie Senior</jsk:nomEquipe>
+    <schema:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">JS Kabylie Senior</schema:name>
+    <jsk:categorie rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Senior</jsk:categorie>
+    <jsk:division rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ligue 1 Mobilis</jsk:division>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#inclutMatch">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Competition"/>
+    <rdfs:range rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match"/>
+    <rdfs:label xml:lang="fr">inclut match</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#Match_2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#MatchCoupe"/>
+    <rdfs:label xml:lang="fr">JSK 1-0 MCA (Coupe d'Algérie)</rdfs:label>
+    <jsk:saison rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2025/2026</jsk:saison>
+    <jsk:dateMatch rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-02-14T15:00:00+00:00</jsk:dateMatch>
+    <jsk:scoreDomicile rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</jsk:scoreDomicile>
+    <jsk:scoreExterieur rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</jsk:scoreExterieur>
+    <jsk:equipeDomicile rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#EquipeSenior_JSK"/>
+    <jsk:equipeExterieure rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#EquipeSenior_MCA"/>
+    <jsk:seJoueDans rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Stade_2"/>
+    <jsk:faitPartieDe rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Competition_Coupe"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#Indisponibilite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:subClassOf rdf:nodeID="N104172ed88424e828a3273b3a529d5d7"/>
+    <rdfs:subClassOf rdf:nodeID="Ne62ee6af647d4ba7be1b5ba462090db2"/>
+    <rdfs:subClassOf rdf:nodeID="Nd9565902bc82412f93dd4fd93bad11f6"/>
+    <rdfs:subClassOf rdf:nodeID="N2654b8d4a64642d99f1492041382f541"/>
+    <rdfs:subClassOf rdf:nodeID="Nf739b2af76f646e9b3376dc4c9caac2b"/>
+    <rdfs:subClassOf rdf:nodeID="N7b18dd10f10c4420b70545d5b795d84b"/>
+    <rdfs:subClassOf rdf:nodeID="Nc15fcce535944caf972812d68773218d"/>
+    <rdfs:label xml:lang="fr">Indisponibilité</rdfs:label>
+    <rdfs:label xml:lang="en">Unavailability</rdfs:label>
+    <rdfs:comment xml:lang="fr">Période durant laquelle un joueur est inapte.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="N0bc12bee05c048af9addcf0e2662e36d"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N43f03bce61ee440788abf42f1eb1aa19">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#MatchChampionnat"/>
+    <rdf:rest rdf:nodeID="N02acd04b6c154d1d8a90d667c7485acf"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N05b4028f1d524cbeb508ef82e0c8fc4f">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#entraine"/>
+    <owl:someValuesFrom rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Equipe"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N98d1f1427e3247048b5b13d0d83b3312">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#estRecuPar"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#possedeEquipe">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Club"/>
+    <rdfs:range rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Equipe"/>
+    <owl:inverseOf rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#appartientAuClub"/>
+    <rdfs:label xml:lang="fr">possède équipe</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur"/>
+    <rdfs:label xml:lang="fr">Arthur Bada</rdfs:label>
+    <jsk:nom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bada</jsk:nom>
+    <jsk:prenom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Arthur</jsk:prenom>
+    <foaf:familyName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bada</foaf:familyName>
+    <foaf:givenName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Arthur</foaf:givenName>
+    <jsk:dateNaissance rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2003-04-17T00:00:00+00:00</jsk:dateNaissance>
+    <jsk:nationalite rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ivoirienne</jsk:nationalite>
+    <jsk:numeroMaillot rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">14</jsk:numeroMaillot>
+    <jsk:piedFort rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Droit</jsk:piedFort>
+    <jsk:taille rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">184</jsk:taille>
+    <jsk:statutDisponibilite rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Suspendu</jsk:statutDisponibilite>
+    <jsk:appartientAEquipe rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#EquipeSenior_JSK"/>
+    <jsk:joueAu rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Poste_Milieu"/>
+    <jsk:joueAu rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Poste_Defenseur"/>
+    <jsk:participeAMatch rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match_1"/>
+    <jsk:participeAMatch rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match_2"/>
+    <jsk:estConvoquePour rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match_4"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#nom">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Personne"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="fr">nom</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N35ad364c6bb249d89c29723e87124fc9">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N592797afb13940338a3d11e5210e8e07"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#Buteur">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur"/>
+    <rdfs:label xml:lang="fr">Buteur</rdfs:label>
+    <rdfs:label xml:lang="en">Goalscorer</rdfs:label>
+    <rdfs:comment xml:lang="fr">Joueur ayant marqué au moins un but.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="Nc0ab1fd7b1c14f97a661db46dc0fe4ca"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#codePoste">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Poste"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="fr">code du poste</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb91148d12b014721a71b3ca36be3ee24">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#EquipeSenior_JSK"/>
+    <rdf:rest rdf:nodeID="Nd73fb18b6623402f86909a99df3b27b8"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfd5a3ef3332746d6878e70acdc44820e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#gravite"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#Match_3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#MatchAmical"/>
+    <rdfs:label xml:lang="fr">JSK 3-1 MCA (Amical)</rdfs:label>
+    <jsk:saison rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2025/2026</jsk:saison>
+    <jsk:dateMatch rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-08-05T17:30:00+00:00</jsk:dateMatch>
+    <jsk:scoreDomicile rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</jsk:scoreDomicile>
+    <jsk:scoreExterieur rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</jsk:scoreExterieur>
+    <jsk:equipeDomicile rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#EquipeSenior_JSK"/>
+    <jsk:equipeExterieure rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#EquipeSenior_MCA"/>
+    <jsk:seJoueDans rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Stade_1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#Stade_2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Stade"/>
+    <rdfs:label xml:lang="fr">Stade du 5 Juillet</rdfs:label>
+    <jsk:nomStade rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Stade du 5-Juillet-1962</jsk:nomStade>
+    <schema:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Stade du 5-Juillet-1962</schema:name>
+    <jsk:ville rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Alger</jsk:ville>
+    <jsk:capacite rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">64200</jsk:capacite>
+    <owl:sameAs rdf:resource="http://dbpedia.org/resource/Stade_du_5_Juillet"/>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q1535159"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur_3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur"/>
+    <rdfs:label xml:lang="fr">Redouane Berkane</rdfs:label>
+    <jsk:nom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Berkane</jsk:nom>
+    <jsk:prenom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Redouane</jsk:prenom>
+    <foaf:familyName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Berkane</foaf:familyName>
+    <foaf:givenName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Redouane</foaf:givenName>
+    <jsk:dateNaissance rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2003-07-07T00:00:00+00:00</jsk:dateNaissance>
+    <jsk:nationalite rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Algérienne</jsk:nationalite>
+    <jsk:numeroMaillot rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9</jsk:numeroMaillot>
+    <jsk:piedFort rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Droit</jsk:piedFort>
+    <jsk:taille rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">188</jsk:taille>
+    <jsk:statutDisponibilite rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disponible</jsk:statutDisponibilite>
+    <jsk:appartientAEquipe rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#EquipeSenior_JSK"/>
+    <jsk:joueAu rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Poste_Attaquant"/>
+    <jsk:participeAMatch rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match_1"/>
+    <jsk:participeAMatch rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match_2"/>
+    <jsk:estConvoquePour rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match_4"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#Club">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:subClassOf rdf:resource="http://dbpedia.org/ontology/SoccerClub"/>
+    <rdfs:subClassOf rdf:nodeID="Nb2dfad17ec1b49c08318a50a702dad26"/>
+    <rdfs:subClassOf rdf:nodeID="Nc0c3f6276dfc4e438bbb6cfe036a214d"/>
+    <rdfs:subClassOf rdf:nodeID="N62b461cc98a9419aa1ca7ef1a2afcb52"/>
+    <rdfs:subClassOf rdf:nodeID="N731c70fc7b674001ace5f0992cc7ad57"/>
+    <rdfs:label xml:lang="fr">Club</rdfs:label>
+    <rdfs:label xml:lang="en">Club</rdfs:label>
+    <rdfs:comment xml:lang="fr">Entité sportive morale affiliée aux compétitions officielles.</rdfs:comment>
+    <owl:disjointWith rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Personne"/>
+    <owl:disjointWith rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Equipe"/>
+    <owl:disjointWith rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Poste"/>
+    <owl:disjointWith rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Stade"/>
+    <owl:disjointWith rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Competition"/>
+    <owl:disjointWith rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match"/>
+    <owl:disjointWith rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#EvenementDeMatch"/>
+    <owl:disjointWith rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Indisponibilite"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#appartientAuClub">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Equipe"/>
+    <rdfs:range rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Club"/>
+    <rdfs:label xml:lang="fr">appartient au club</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#estConvoquePour">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur"/>
+    <rdfs:range rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match"/>
+    <owl:inverseOf rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#aPourConvoque"/>
+    <rdfs:label xml:lang="fr">est convoqué pour</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0c91064ee457490492ff482c38445dd9">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="Nea16f01a646c4f648bae8727eb8d39a2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#statutSuivi">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Indisponibilite"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="fr">statut de suivi</rdfs:label>
+    <rdfs:comment xml:lang="fr">Statut administratif ou clinique de suivi (En soins, En cours, Clôturée), distinct de la validité temporelle d'intervalle.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#nomClub">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Club"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="fr">nom du club</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbbaa4590cd1d4ca58b3cf7539f08fa1f">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#seJoueDans"/>
+    <owl:someValuesFrom rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Stade"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#Stade">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:subClassOf rdf:resource="http://schema.org/StadiumOrArena"/>
+    <rdfs:subClassOf rdf:nodeID="N439918c0b58441e1921b9f24460d2d40"/>
+    <rdfs:subClassOf rdf:nodeID="N7da5cd81543f43878f4717c0a2a5b4c1"/>
+    <rdfs:subClassOf rdf:nodeID="N2e123cb6a1df4aa3a066d0aa71078e71"/>
+    <rdfs:label xml:lang="fr">Stade</rdfs:label>
+    <rdfs:label xml:lang="en">Stadium</rdfs:label>
+    <rdfs:comment xml:lang="fr">Enceinte sportive accueillant les rencontres.</rdfs:comment>
+    <owl:disjointWith rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Competition"/>
+    <owl:disjointWith rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match"/>
+    <owl:disjointWith rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#EvenementDeMatch"/>
+    <owl:disjointWith rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Indisponibilite"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#estRecuPar">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Carton"/>
+    <rdfs:range rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur"/>
+    <owl:inverseOf rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#aRecuCarton"/>
+    <rdfs:label xml:lang="fr">est reçu par</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd9565902bc82412f93dd4fd93bad11f6">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#dateDebutIndispo"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#EvenementDeMatch">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:subClassOf rdf:nodeID="N28816fe89d38432c98f78d6b085b0f57"/>
+    <rdfs:subClassOf rdf:nodeID="N373f28a85f594b02b8eedffcdb7530aa"/>
+    <rdfs:subClassOf rdf:nodeID="N86b7a4d9c1d7418da8b60ab81d459c2a"/>
+    <rdfs:label xml:lang="fr">Événement de match</rdfs:label>
+    <rdfs:label xml:lang="en">Match Event</rdfs:label>
+    <rdfs:comment xml:lang="fr">Fait notable survenu pendant un match.</rdfs:comment>
+    <owl:disjointWith rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Indisponibilite"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4f2dba120665475faf2c6723f0bc7c7a">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Suspension"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#aPourJoueur">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Equipe"/>
+    <rdfs:range rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur"/>
+    <rdfs:label xml:lang="fr">a pour joueur</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#paysClub">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Club"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="fr">pays du club</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#equipeDomicile">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match"/>
+    <rdfs:range rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Equipe"/>
+    <owl:inverseOf rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#joueADomicile"/>
+    <rdfs:label xml:lang="fr">a pour équipe à domicile</rdfs:label>
+    <rdfs:subPropertyOf rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#opposeEquipe"/>
+    <owl:propertyDisjointWith rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#equipeExterieure"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#joueADomicile">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Equipe"/>
+    <rdfs:range rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match"/>
+    <rdfs:label xml:lang="fr">joue à domicile</rdfs:label>
+    <rdfs:subPropertyOf rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#joue"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf0a8f6f07c7b449380713dd42c35515f">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#nombreMatchsSuspension"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0b869b3b13834e4fbcf4dcb6537efc70">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#estMarquePar"/>
+    <owl:someValuesFrom rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N34aec59d89b3458588390b826a9dc008">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Blessure"/>
+    <rdf:rest rdf:nodeID="N9b457597aa814105938f58291996a7d0"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#nationalite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Personne"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="fr">nationalité</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://schema.org/SportsTeam">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#opposeEquipe">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match"/>
+    <rdfs:range rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Equipe"/>
+    <owl:inverseOf rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#joue"/>
+    <rdfs:label xml:lang="fr">oppose équipe</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#typeBlessure">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Blessure"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="fr">type de blessure</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#seProduitDans">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#EvenementDeMatch"/>
+    <rdfs:range rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match"/>
+    <owl:inverseOf rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#aPourEvenement"/>
+    <rdfs:label xml:lang="fr">se produit dans</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur_4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur"/>
+    <rdfs:label xml:lang="fr">Mohamed Amine Madani</rdfs:label>
+    <jsk:nom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Madani</jsk:nom>
+    <jsk:prenom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mohamed Amine</jsk:prenom>
+    <foaf:familyName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Madani</foaf:familyName>
+    <foaf:givenName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mohamed Amine</foaf:givenName>
+    <jsk:dateNaissance rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1992-03-20T00:00:00+00:00</jsk:dateNaissance>
+    <jsk:nationalite rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Algérienne</jsk:nationalite>
+    <jsk:numeroMaillot rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</jsk:numeroMaillot>
+    <jsk:piedFort rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Droit</jsk:piedFort>
+    <jsk:taille rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">187</jsk:taille>
+    <jsk:statutDisponibilite rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disponible</jsk:statutDisponibilite>
+    <jsk:appartientAEquipe rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#EquipeSenior_JSK"/>
+    <jsk:joueAu rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Poste_Defenseur"/>
+    <jsk:participeAMatch rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match_1"/>
+    <jsk:participeAMatch rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match_2"/>
+    <jsk:estConvoquePour rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match_4"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9c961f28ebb041f687c79dfb8d14690d">
+    <rdf:first rdf:nodeID="N3fffe785f6794eafba25696c1aa161c9"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N86c7f377b1b84824ae1ab641d1ec6394">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#equipeDomicile"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#Blessure">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Indisponibilite"/>
+    <rdfs:subClassOf rdf:nodeID="N9ac129aee26e4c3e9d6b64c60741090e"/>
+    <rdfs:subClassOf rdf:nodeID="Nfd5a3ef3332746d6878e70acdc44820e"/>
+    <rdfs:label xml:lang="fr">Blessure</rdfs:label>
+    <rdfs:label xml:lang="en">Injury</rdfs:label>
+    <rdfs:comment xml:lang="fr">Indisponibilité médicale consécutive à une lésion physique.</rdfs:comment>
+    <owl:disjointWith rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Suspension"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#JoueurIndisponible">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur"/>
+    <rdfs:label xml:lang="fr">Joueur indisponible</rdfs:label>
+    <rdfs:label xml:lang="en">Unavailable Player</rdfs:label>
+    <rdfs:comment xml:lang="fr">Joueur frappé par au moins une indisponibilité active à la date d'analyse (estActive = true).</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="N0c91064ee457490492ff482c38445dd9"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N86eed467c4a5457eaa95ffa1ebf8d2ca">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+    <owl:distinctMembers rdf:nodeID="N78f6e4f5a72747d8b84503f07e771872"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndc501139e73b4b96be2e1f6784facd0c">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#EvenementDeMatch"/>
+    <rdf:rest rdf:nodeID="N8bc701eaf470411c9b089bd950069f08"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7b18dd10f10c4420b70545d5b795d84b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#statutSuivi"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1f816995318747a5aee7c72edb5c764b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#estMarquePar"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#affecteJoueur">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Indisponibilite"/>
+    <rdfs:range rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur"/>
+    <owl:inverseOf rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#subitIndisponibilite"/>
+    <rdfs:label xml:lang="fr">affecte joueur</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:label xml:lang="fr">Ontologie du Club de Football JS Kabylie (JSK)</rdfs:label>
+    <rdfs:label xml:lang="en">JS Kabylie (JSK) Football Club Ontology</rdfs:label>
+    <rdfs:comment xml:lang="fr">Ontologie OWL 2 DL (expressivité ALCHIN(D)) de gestion sportive et d'interconnexion Linked Open Data pour la Jeunesse Sportive de Kabylie.</rdfs:comment>
+    <owl:versionInfo>2.0.0</owl:versionInfo>
+    <dcterms:title xml:lang="fr">Ontologie du Club de Football JS Kabylie (JSK)</dcterms:title>
+    <dcterms:creator>Belhadj Amar &amp; Tareb Djillali (M2 SII — UMMTO)</dcterms:creator>
+    <dcterms:contributor>Mme AIT YAKOUB</dcterms:contributor>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#appartientAEquipe">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur"/>
+    <rdfs:range rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Equipe"/>
+    <owl:inverseOf rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#aPourJoueur"/>
+    <rdfs:label xml:lang="fr">appartient à l'équipe</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N32ef342df8934be7a2d918f0577f703e">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match_4"/>
+    <rdf:rest rdf:nodeID="N9b185c8ab0e0419a8a1529812f8b0334"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#JSK">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Club"/>
+    <rdfs:label xml:lang="fr">JS Kabylie</rdfs:label>
+    <jsk:nomClub rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Jeunesse Sportive de Kabylie</jsk:nomClub>
+    <schema:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">JS Kabylie</schema:name>
+    <jsk:paysClub rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Algérie</jsk:paysClub>
+    <jsk:couleurs rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Jaune</jsk:couleurs>
+    <jsk:couleurs rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Vert</jsk:couleurs>
+    <owl:sameAs rdf:resource="http://dbpedia.org/resource/JS_Kabylie"/>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q862218"/>
+    <jsk:possedeEquipe rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#EquipeSenior_JSK"/>
+    <jsk:possedeEquipe rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#EquipeJeune_JSK"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#estActive">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Indisponibilite"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    <rdfs:label xml:lang="fr">indisponibilité active</rdfs:label>
+    <rdfs:comment xml:lang="fr">Indicateur booléen d'état actif à la date de référence (10 mars 2026) pour la classification OWL 2 DL IndisponibiliteActive ; ne remplace pas la comparaison temporelle avec dateMatch.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#aRecuCarton">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur"/>
+    <rdfs:range rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Carton"/>
+    <rdfs:label xml:lang="fr">a reçu carton</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#estMarquePar">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#But"/>
+    <rdfs:range rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur"/>
+    <owl:inverseOf rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#aMarque"/>
+    <rdfs:label xml:lang="fr">est marqué par</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb2dfad17ec1b49c08318a50a702dad26">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#possedeEquipe"/>
+    <owl:someValuesFrom rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Equipe"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#dateMatch">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    <rdfs:label xml:lang="fr">date et heure du match</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8ab5e68646104722a8c5012b803159f1">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#EquipeSenior"/>
+    <rdf:rest rdf:nodeID="Na623c21426c840cf88aaf82994ab8334"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfaec5f8e73d04fdfa2a364e56b5f47ee">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#JoueurIndisponible"/>
+    <rdf:rest rdf:nodeID="N55184247e23a46098076c4790af9edf1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N16855396704e4f4298e5342183ab8816">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Club"/>
+    <rdf:rest rdf:nodeID="N5e816f9ea3a84f0195dc0ba385134e6f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2ff93bf05eab4da2a04c2183a7d8030b">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#EquipeSenior"/>
+    <rdf:rest rdf:nodeID="N68a4c74922234cf1a3404cb637870951"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd362373c0a0e45f49c30e162011b6aa4">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Entraineur_1"/>
+    <rdf:rest rdf:nodeID="Nc4ede3f95d334de9bf8d997bfeb8c23c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N731c70fc7b674001ace5f0992cc7ad57">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#couleurs"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/ontology/FootballMatch">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N78ac0a82d6f44f818ec89578f32f99ad">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#codePoste"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#prenom">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Personne"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="fr">prénom</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N35767f57103641d3be05bec0962c4194">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Blessure"/>
+    <rdf:rest rdf:nodeID="N4f2dba120665475faf2c6723f0bc7c7a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7112b31c7eca443f927b3e1a27380798">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Poste_Defenseur"/>
+    <rdf:rest rdf:nodeID="N2969a27b4c4843bda1fd9fcdabec067c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N77827d09d8e4401b94d612f3fb585520">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#nomEquipe"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#But_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#But"/>
+    <rdfs:label xml:lang="fr">But de Redouane Berkane (34e min)</rdfs:label>
+    <jsk:minuteMatch rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">34</jsk:minuteMatch>
+    <jsk:typeBut rdf:datatype="http://www.w3.org/2001/XMLSchema#string">JeuCourant</jsk:typeBut>
+    <jsk:seProduitDans rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match_1"/>
+    <jsk:estMarquePar rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur_3"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N55184247e23a46098076c4790af9edf1">
+    <rdf:first rdf:nodeID="Na8c475045d44405ea72e2f4ef6a3d544"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne1ce906cb5f648538078776b89ce3879">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur_2"/>
+    <rdf:rest rdf:nodeID="Nefd127be9c9f49919b598e0c98c4e172"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N68da1f62a6544525b934cbd8c9776033">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#dateNaissance"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb4ceb3f0356c45bc941014ba60ed1afd">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#categorie"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0f3a13cf3de143fd8cb38b228bfe2c18">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#statutDisponibilite"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9b457597aa814105938f58291996a7d0">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Suspension"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N47f5eba2657e40f48468ad52613c979c">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#CartonRouge_1"/>
+    <rdf:rest rdf:nodeID="N5cd01e12e4a84d99bde2ef26b2c2aa1c"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#categorie">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Equipe"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="fr">catégorie</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N02acd04b6c154d1d8a90d667c7485acf">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#MatchCoupe"/>
+    <rdf:rest rdf:nodeID="Nda653803dadf446c81b9c27ebd37d14a"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#Competition_Championnat">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Competition"/>
+    <rdfs:label xml:lang="fr">Ligue 1 Mobilis</rdfs:label>
+    <jsk:nomCompetition rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ligue 1 Mobilis</jsk:nomCompetition>
+    <jsk:typeCompetition rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Championnat</jsk:typeCompetition>
+    <owl:sameAs rdf:resource="http://dbpedia.org/resource/Algerian_Ligue_Professionnelle_1"/>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q647746"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#numeroMaillot">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:label xml:lang="fr">numéro de maillot</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#scoreDomicile">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:label xml:lang="fr">score domicile</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5e816f9ea3a84f0195dc0ba385134e6f">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Personne"/>
+    <rdf:rest rdf:nodeID="N2b65d47e0e004b24a191fafa425795a4"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na984791001d94773a434aaba6fdf0f2f">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#estRecuPar"/>
+    <owl:someValuesFrom rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N77ac7c4446c24cd1ae0f30d8c00610c3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N6594919cfd5f47c3b38fcc4b924e41d7"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#nombreMatchsSuspension">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Suspension"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:label xml:lang="fr">nombre de matchs de suspension</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#nomEquipe">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Equipe"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="fr">nom d'équipe</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#Poste_Defenseur">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Poste"/>
+    <rdfs:label xml:lang="fr">Défenseur</rdfs:label>
+    <jsk:codePoste rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DEF</jsk:codePoste>
+    <jsk:libellePoste rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Défenseur</jsk:libellePoste>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf64008ab6cfd494fbde2c78862b67071">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match_1"/>
+    <rdf:rest rdf:nodeID="N0036cbc033cb42edb9910c28836feb07"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc6bf5e3a9f2e4fa0985bde4b36ef904b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#division"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#dateNaissance">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Personne"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    <rdfs:label xml:lang="fr">date de naissance</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#Entraineur">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Personne"/>
+    <rdfs:subClassOf rdf:nodeID="N05b4028f1d524cbeb508ef82e0c8fc4f"/>
+    <rdfs:subClassOf rdf:nodeID="N8ce8fa109cfd4c79a554df2bce9496e6"/>
+    <rdfs:label xml:lang="fr">Entraîneur</rdfs:label>
+    <rdfs:label xml:lang="en">Coach</rdfs:label>
+    <rdfs:comment xml:lang="fr">Technicien chargé de la direction sportive d'une équipe.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#closeMatch">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2bc266e0d35c49ed963382baa4b69b0e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#taille"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#Match_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#MatchChampionnat"/>
+    <rdfs:label xml:lang="fr">JSK 2-1 MCA (Ligue 1)</rdfs:label>
+    <jsk:saison rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2025/2026</jsk:saison>
+    <jsk:dateMatch rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-10-18T19:00:00+00:00</jsk:dateMatch>
+    <jsk:scoreDomicile rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</jsk:scoreDomicile>
+    <jsk:scoreExterieur rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</jsk:scoreExterieur>
+    <jsk:equipeDomicile rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#EquipeSenior_JSK"/>
+    <jsk:equipeExterieure rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#EquipeSenior_MCA"/>
+    <jsk:seJoueDans rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Stade_1"/>
+    <jsk:faitPartieDe rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Competition_Championnat"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N79a3af5ecb5946938b70b23f76104e09">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#nomCompetition"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6594919cfd5f47c3b38fcc4b924e41d7">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#MatchChampionnat"/>
+    <rdf:rest rdf:nodeID="N838f85af2b7546b2aac57a288cf57c04"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#But">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#EvenementDeMatch"/>
+    <rdfs:subClassOf rdf:nodeID="N0b869b3b13834e4fbcf4dcb6537efc70"/>
+    <rdfs:subClassOf rdf:nodeID="N1f816995318747a5aee7c72edb5c764b"/>
+    <rdfs:subClassOf rdf:nodeID="N59489fb799674ff6807cde4eda9b3c92"/>
+    <rdfs:label xml:lang="fr">But</rdfs:label>
+    <rdfs:label xml:lang="en">Goal</rdfs:label>
+    <rdfs:comment xml:lang="fr">But inscrit lors d'un match.</rdfs:comment>
+    <owl:disjointWith rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Carton"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndf4dea65cd4843b8924310870c3f6efc">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#nationalite"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#Poste_Milieu">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Poste"/>
+    <rdfs:label xml:lang="fr">Milieu de terrain</rdfs:label>
+    <jsk:codePoste rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MIL</jsk:codePoste>
+    <jsk:libellePoste rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Milieu de terrain</jsk:libellePoste>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#EquipeSenior">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Equipe"/>
+    <rdfs:label xml:lang="fr">Équipe Senior</rdfs:label>
+    <rdfs:label xml:lang="en">Senior Team</rdfs:label>
+    <rdfs:comment xml:lang="fr">Équipe fanion évoluant en division professionnelle.</rdfs:comment>
+    <owl:disjointWith rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#EquipeJeune"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#couleurs">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Club"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="fr">couleurs du club</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#Poste_Attaquant">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Poste"/>
+    <rdfs:label xml:lang="fr">Attaquant</rdfs:label>
+    <jsk:codePoste rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ATT</jsk:codePoste>
+    <jsk:libellePoste rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Attaquant</jsk:libellePoste>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#aPourEvenement">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match"/>
+    <rdfs:range rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#EvenementDeMatch"/>
+    <rdfs:label xml:lang="fr">a pour événement</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N59489fb799674ff6807cde4eda9b3c92">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#typeBut"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#couleurCarton">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Carton"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="fr">couleur du carton</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#estOccupePar">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Poste"/>
+    <rdfs:range rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur"/>
+    <rdfs:label xml:lang="fr">est occupé par</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Personne"/>
+    <rdfs:subClassOf rdf:resource="http://dbpedia.org/ontology/SoccerPlayer"/>
+    <rdfs:subClassOf rdf:nodeID="N6350a41e4ff84246b6a305f1d05b2002"/>
+    <rdfs:subClassOf rdf:nodeID="Nd95ff9f9fc0e41e198c6403642cfcd1c"/>
+    <rdfs:subClassOf rdf:nodeID="Nc110b25aeac24f3ab25b811d13deff59"/>
+    <rdfs:subClassOf rdf:nodeID="N3a02509f7ec94f1dac1af96a2c012902"/>
+    <rdfs:subClassOf rdf:nodeID="N1e93eac996324087b2ac0a9b44676b24"/>
+    <rdfs:subClassOf rdf:nodeID="N2bc266e0d35c49ed963382baa4b69b0e"/>
+    <rdfs:subClassOf rdf:nodeID="N0f3a13cf3de143fd8cb38b228bfe2c18"/>
+    <rdfs:label xml:lang="fr">Joueur</rdfs:label>
+    <rdfs:label xml:lang="en">Player</rdfs:label>
+    <rdfs:comment xml:lang="fr">Footballeur licencié au sein d'une équipe.</rdfs:comment>
+    <owl:disjointWith rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Entraineur"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://xmlns.com/foaf/0.1/Person">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#MatchOfficiel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match"/>
+    <rdfs:subClassOf rdf:nodeID="Nc65e8e8eadc64c9fa38e3d038f08eb02"/>
+    <rdfs:subClassOf rdf:nodeID="Ncda8f429d2244e7dbf3a00afac569735"/>
+    <rdfs:label xml:lang="fr">Match officiel</rdfs:label>
+    <rdfs:label xml:lang="en">Official Match</rdfs:label>
+    <rdfs:comment xml:lang="fr">Match de championnat ou de coupe.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="N77ac7c4446c24cd1ae0f30d8c00610c3"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Naec8306e9f9246c9a5d2100873b0c945">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#seJoueDans"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#division">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Equipe"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="fr">division</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#faitPartieDe">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match"/>
+    <rdfs:range rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Competition"/>
+    <owl:inverseOf rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#inclutMatch"/>
+    <rdfs:label xml:lang="fr">fait partie de</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#Personne">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:subClassOf rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+    <rdfs:subClassOf rdf:nodeID="Nd3710ac185f248c98e12db6cce6f9952"/>
+    <rdfs:subClassOf rdf:nodeID="N23fa8cdcc976464e9315d33624541215"/>
+    <rdfs:subClassOf rdf:nodeID="N68da1f62a6544525b934cbd8c9776033"/>
+    <rdfs:subClassOf rdf:nodeID="Ndf4dea65cd4843b8924310870c3f6efc"/>
+    <rdfs:label xml:lang="fr">Personne</rdfs:label>
+    <rdfs:label xml:lang="en">Person</rdfs:label>
+    <rdfs:comment xml:lang="fr">Individu intervenant dans l'activité du club.</rdfs:comment>
+    <owl:disjointWith rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Equipe"/>
+    <owl:disjointWith rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Poste"/>
+    <owl:disjointWith rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Stade"/>
+    <owl:disjointWith rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Competition"/>
+    <owl:disjointWith rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match"/>
+    <owl:disjointWith rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#EvenementDeMatch"/>
+    <owl:disjointWith rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Indisponibilite"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N94791d976b484197ad6a4412f9aa8b37">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#equipeDomicile"/>
+    <owl:someValuesFrom rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Equipe"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#Poste_Gardien">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Poste"/>
+    <rdfs:label xml:lang="fr">Gardien de but</rdfs:label>
+    <jsk:codePoste rdf:datatype="http://www.w3.org/2001/XMLSchema#string">GB</jsk:codePoste>
+    <jsk:libellePoste rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Gardien de but</jsk:libellePoste>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#participeAMatch">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur"/>
+    <rdfs:range rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match"/>
+    <owl:inverseOf rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#aPourParticipant"/>
+    <rdfs:label xml:lang="fr">participe au match</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Naea8ab511fe54aa3a774cbbf35e7a7aa">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#couleurCarton"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#JoueurEnConflitSelection">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#JoueurIndisponible"/>
+    <rdfs:label xml:lang="fr">Joueur en conflit de sélection</rdfs:label>
+    <rdfs:label xml:lang="en">Selection Conflict Player</rdfs:label>
+    <rdfs:comment xml:lang="fr">Pré-alerte structurelle OWL 2 DL : joueur activement indisponible convoqué pour un match officiel ; la confirmation temporelle [dateDebutIndispo, dateFinIndispo] sur dateMatch est réalisée par SPARQL (CQ5).</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="N9bf85ba01557414190547b8f37b00524"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#saison">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="fr">saison sportive</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0bc12bee05c048af9addcf0e2662e36d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N34aec59d89b3458588390b826a9dc008"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur_2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur"/>
+    <rdfs:label xml:lang="fr">Alexis Guendouz</rdfs:label>
+    <jsk:nom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Guendouz</jsk:nom>
+    <jsk:prenom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Alexis</jsk:prenom>
+    <foaf:familyName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Guendouz</foaf:familyName>
+    <foaf:givenName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Alexis</foaf:givenName>
+    <jsk:dateNaissance rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1996-01-26T00:00:00+00:00</jsk:dateNaissance>
+    <jsk:nationalite rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Algérienne</jsk:nationalite>
+    <jsk:nationalite rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Française</jsk:nationalite>
+    <jsk:numeroMaillot rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">16</jsk:numeroMaillot>
+    <jsk:piedFort rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Droit</jsk:piedFort>
+    <jsk:taille rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">190</jsk:taille>
+    <jsk:statutDisponibilite rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Blessé</jsk:statutDisponibilite>
+    <jsk:appartientAEquipe rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#EquipeSenior_JSK"/>
+    <jsk:joueAu rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Poste_Gardien"/>
+    <owl:sameAs rdf:resource="http://dbpedia.org/resource/Alexis_Guendouz"/>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q97349137"/>
+    <jsk:participeAMatch rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match_1"/>
+    <jsk:participeAMatch rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match_2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#dateFinIndispo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Indisponibilite"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    <rdfs:label xml:lang="fr">date de fin d'indisponibilité</rdfs:label>
+    <rdfs:comment xml:lang="fr">Date de fin calendaire (confirmée ou estimée selon statutDateFin) ; omise si la date de fin est inconnue (notamment pour une suspension en nombre de matchs sans calendrier complet).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4d6c12be2f4d42f3b15f2f597311ae9c">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#equipeExterieure"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nda653803dadf446c81b9c27ebd37d14a">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#MatchAmical"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N67a3ca3ab13f4a69907a42cdb9bfade2">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match_3"/>
+    <rdf:rest rdf:nodeID="N32ef342df8934be7a2d918f0577f703e"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1e93eac996324087b2ac0a9b44676b24">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#piedFort"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#joue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Equipe"/>
+    <rdfs:range rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match"/>
+    <rdfs:label xml:lang="fr">joue</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N439918c0b58441e1921b9f24460d2d40">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#nomStade"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#libellePoste">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Poste"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="fr">libellé du poste</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N32605c3a3e924c9e94d4c1763d49d954">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Stade_2"/>
+    <rdf:rest rdf:nodeID="N96cd9eb339c342659dd8d29cf7b296da"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://xmlns.com/foaf/0.1/givenName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#joueALExterieur">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Equipe"/>
+    <rdfs:range rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match"/>
+    <rdfs:label xml:lang="fr">joue à l'extérieur</rdfs:label>
+    <rdfs:subPropertyOf rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#joue"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N23fa8cdcc976464e9315d33624541215">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#prenom"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#scoreExterieur">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:label xml:lang="fr">score extérieur</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N86a09a8962ca4e448429c78751b159ed">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N8ab5e68646104722a8c5012b803159f1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#EquipeJeune_JSK">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#EquipeJeune"/>
+    <rdfs:label xml:lang="fr">JSK U21</rdfs:label>
+    <jsk:nomEquipe rdf:datatype="http://www.w3.org/2001/XMLSchema#string">JS Kabylie U21</jsk:nomEquipe>
+    <schema:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">JS Kabylie U21</schema:name>
+    <jsk:categorie rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Jeune U21</jsk:categorie>
+    <jsk:division rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ligue 1 Mobilis U21</jsk:division>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nefd127be9c9f49919b598e0c98c4e172">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur_3"/>
+    <rdf:rest rdf:nodeID="Nac0e4b57229f409584bdc050280e9673"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2e123cb6a1df4aa3a066d0aa71078e71">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#capacite"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#Stade_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Stade"/>
+    <rdfs:label xml:lang="fr">Stade Hocine Aït Ahmed</rdfs:label>
+    <jsk:nomStade rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Stade Hocine Aït Ahmed</jsk:nomStade>
+    <schema:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Stade Hocine Aït Ahmed</schema:name>
+    <jsk:ville rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tizi Ouzou</jsk:ville>
+    <jsk:capacite rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">50766</jsk:capacite>
+    <skos:closeMatch rdf:resource="http://dbpedia.org/resource/Hocine_Aït_Ahmed_Stadium"/>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q3495484"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncb2d59d5efe3407699fc94cf5f7f7d97">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Poste_Attaquant"/>
+    <rdf:rest rdf:nodeID="Nd362373c0a0e45f49c30e162011b6aa4"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#MatchAmical">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match"/>
+    <rdfs:label xml:lang="fr">Match amical</rdfs:label>
+    <rdfs:label xml:lang="en">Friendly Match</rdfs:label>
+    <rdfs:comment xml:lang="fr">Rencontre de préparation hors compétition officielle.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nac0e4b57229f409584bdc050280e9673">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur_4"/>
+    <rdf:rest rdf:nodeID="Nbd2fecf98ade40b891894d7db8125d32"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#CartonJaune_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Carton"/>
+    <rdfs:label xml:lang="fr">Carton jaune d'Arthur Bada (52e min)</rdfs:label>
+    <jsk:minuteMatch rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">52</jsk:minuteMatch>
+    <jsk:couleurCarton rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Jaune</jsk:couleurCarton>
+    <jsk:seProduitDans rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match_1"/>
+    <jsk:estRecuPar rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur_1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne7ec6c18fb6c4133a3f8c8492dd22d84">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#MatchChampionnat"/>
+    <rdf:rest rdf:nodeID="N2d3ebc1de76047e597a2895e06d6ea29"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://xmlns.com/foaf/0.1/familyName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4103b6aad4ae45fcbdebb86066b1e80f">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#opposeEquipe"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#estEntraineePar">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Equipe"/>
+    <rdfs:range rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Entraineur"/>
+    <rdfs:label xml:lang="fr">est entraînée par</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#seJoueDans">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match"/>
+    <rdfs:range rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Stade"/>
+    <owl:inverseOf rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#accueilleMatch"/>
+    <rdfs:label xml:lang="fr">se joue dans</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbbb552e31b30494881ffb7c843a9452e">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Competition_Coupe"/>
+    <rdf:rest rdf:nodeID="Nf64008ab6cfd494fbde2c78862b67071"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2654b8d4a64642d99f1492041382f541">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#dateFinIndispo"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#Competition_Coupe">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Competition"/>
+    <rdfs:label xml:lang="fr">Coupe d'Algérie</rdfs:label>
+    <jsk:nomCompetition rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Coupe d'Algérie</jsk:nomCompetition>
+    <jsk:typeCompetition rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Coupe nationale</jsk:typeCompetition>
+    <owl:sameAs rdf:resource="http://dbpedia.org/resource/Algerian_Cup"/>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q2021582"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8bc701eaf470411c9b089bd950069f08">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Indisponibilite"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf739b2af76f646e9b3376dc4c9caac2b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#statutDateFin"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd95ff9f9fc0e41e198c6403642cfcd1c">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#appartientAEquipe"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne62ee6af647d4ba7be1b5ba462090db2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#affecteJoueur"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd73fb18b6623402f86909a99df3b27b8">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#EquipeJeune_JSK"/>
+    <rdf:rest rdf:nodeID="N9f6e6c63f26943b384d67dabc2514ebd"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#minuteMatch">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#EvenementDeMatch"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:label xml:lang="fr">minute du match</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#CartonRouge_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Carton"/>
+    <rdfs:label xml:lang="fr">Carton rouge d'Arthur Bada (92e min)</rdfs:label>
+    <jsk:minuteMatch rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">92</jsk:minuteMatch>
+    <jsk:couleurCarton rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Rouge</jsk:couleurCarton>
+    <jsk:seProduitDans rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match_2"/>
+    <jsk:estRecuPar rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur_1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#EquipeSenior_MCA">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#EquipeSenior"/>
+    <rdfs:label xml:lang="fr">MC Alger Senior</rdfs:label>
+    <jsk:nomEquipe rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MC Alger Senior</jsk:nomEquipe>
+    <schema:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MC Alger Senior</schema:name>
+    <jsk:categorie rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Senior</jsk:categorie>
+    <jsk:division rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ligue 1 Mobilis</jsk:division>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6eba68520b6841789ac1c4b0245403e0">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#typeCompetition"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#joueAu">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur"/>
+    <rdfs:range rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Poste"/>
+    <owl:inverseOf rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#estOccupePar"/>
+    <rdfs:label xml:lang="fr">joue au poste</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#Match_4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#MatchChampionnat"/>
+    <rdfs:label xml:lang="fr">JSK vs MCA (À venir)</rdfs:label>
+    <jsk:saison rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2025/2026</jsk:saison>
+    <jsk:dateMatch rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-03-14T20:00:00+00:00</jsk:dateMatch>
+    <jsk:equipeDomicile rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#EquipeSenior_JSK"/>
+    <jsk:equipeExterieure rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#EquipeSenior_MCA"/>
+    <jsk:seJoueDans rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Stade_1"/>
+    <jsk:faitPartieDe rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Competition_Championnat"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7da5cd81543f43878f4717c0a2a5b4c1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#ville"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#taille">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:label xml:lang="fr">taille (cm)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc0ab1fd7b1c14f97a661db46dc0fe4ca">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N072ce11138734e699e62f374dc92fad9"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N067f39abf1b84b9590bd000e5e62d815">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#appartientAuClub"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#capacite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Stade"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:label xml:lang="fr">capacité</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#Suspension">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Indisponibilite"/>
+    <rdfs:subClassOf rdf:nodeID="Nf0a8f6f07c7b449380713dd42c35515f"/>
+    <rdfs:label xml:lang="fr">Suspension</rdfs:label>
+    <rdfs:label xml:lang="en">Suspension</rdfs:label>
+    <rdfs:comment xml:lang="fr">Indisponibilité disciplinaire privant de compétition.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc65e8e8eadc64c9fa38e3d038f08eb02">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#faitPartieDe"/>
+    <owl:someValuesFrom rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Competition"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N86b7a4d9c1d7418da8b60ab81d459c2a">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#minuteMatch"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#MatchCoupe">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match"/>
+    <rdfs:label xml:lang="fr">Match de coupe</rdfs:label>
+    <rdfs:label xml:lang="en">Cup Match</rdfs:label>
+    <rdfs:comment xml:lang="fr">Rencontre à élimination directe en coupe nationale.</rdfs:comment>
+    <owl:disjointWith rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#MatchAmical"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#statutDisponibilite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="fr">statut de disponibilité</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#gravite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Blessure"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="fr">gravité</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8ce8fa109cfd4c79a554df2bce9496e6">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#diplome"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N032cb832ebf146058f0e04a992dfc6e5">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur"/>
+    <rdf:rest rdf:nodeID="Nab8b5c33a589483b9c1c244b80d60f64"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#Suspension_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Suspension"/>
+    <rdfs:label xml:lang="fr">Suspension disciplinaire d'Arthur Bada</rdfs:label>
+    <jsk:dateDebutIndispo rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-03-08T00:00:00+00:00</jsk:dateDebutIndispo>
+    <jsk:statutDateFin rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Inconnue</jsk:statutDateFin>
+    <jsk:statutSuivi rdf:datatype="http://www.w3.org/2001/XMLSchema#string">En cours</jsk:statutSuivi>
+    <jsk:estActive rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</jsk:estActive>
+    <jsk:nombreMatchsSuspension rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</jsk:nombreMatchsSuspension>
+    <jsk:affecteJoueur rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur_1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#EquipeJeune">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Equipe"/>
+    <rdfs:label xml:lang="fr">Équipe Jeune</rdfs:label>
+    <rdfs:label xml:lang="en">Youth Team</rdfs:label>
+    <rdfs:comment xml:lang="fr">Équipe de formation ou réserve (U21).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc4ede3f95d334de9bf8d997bfeb8c23c">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur_1"/>
+    <rdf:rest rdf:nodeID="Ne1ce906cb5f648538078776b89ce3879"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#aPourParticipant">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match"/>
+    <rdfs:range rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur"/>
+    <rdfs:label xml:lang="fr">a pour participant</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N78f6e4f5a72747d8b84503f07e771872">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#JSK"/>
+    <rdf:rest rdf:nodeID="N3488624b34754572b3f4f9b20e5dc460"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#diplome">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Entraineur"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="fr">diplôme d'entraîneur</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc110b25aeac24f3ab25b811d13deff59">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#joueAu"/>
+    <owl:someValuesFrom rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Poste"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncbaad699d18a49d18aade94a3a0e036b">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Carton"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3fffe785f6794eafba25696c1aa161c9">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#aMarque"/>
+    <owl:someValuesFrom rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#But"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5cd01e12e4a84d99bde2ef26b2c2aa1c">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Blessure_1"/>
+    <rdf:rest rdf:nodeID="N24f7ebc0a4344550bd86a883f6a224a0"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc8d674781776484ebad35f02c4690794">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match"/>
+    <rdf:rest rdf:nodeID="Ndc501139e73b4b96be2e1f6784facd0c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5d3e2f91313543cdb36f4e207b0c4f94">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#dateMatch"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#statutDateFin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Indisponibilite"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="fr">statut de la date de fin</rdfs:label>
+    <rdfs:comment xml:lang="fr">Nature de dateFinIndispo : Confirmee (clôture ou date certaine), Estimee (prévision médicale indicative) ou Inconnue (absence de dateFinIndispo).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne9467bc8010f4694b31f4669072933bd">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N35767f57103641d3be05bec0962c4194"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4c049d6528f64959ae45efdd2411a76b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="Ne7ec6c18fb6c4133a3f8c8492dd22d84"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#typeBut">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#But"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="fr">type de but</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3a02509f7ec94f1dac1af96a2c012902">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#numeroMaillot"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#MatchChampionnat">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match"/>
+    <rdfs:label xml:lang="fr">Match de championnat</rdfs:label>
+    <rdfs:label xml:lang="en">League Match</rdfs:label>
+    <rdfs:comment xml:lang="fr">Rencontre comptant pour le championnat.</rdfs:comment>
+    <owl:disjointWith rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#MatchCoupe"/>
+    <owl:disjointWith rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#MatchAmical"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N300b86a070304ff5aad38d11c009877e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#appartientAuClub"/>
+    <owl:someValuesFrom rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Club"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na259bd0ce3ad4fcab4deb2b99a0467c1">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#MatchAmical"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#dateDebutIndispo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Indisponibilite"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    <rdfs:label xml:lang="fr">date de début d'indisponibilité</rdfs:label>
+    <rdfs:comment xml:lang="fr">Date de début effective de la période d'indisponibilité (validité temporelle).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2b65d47e0e004b24a191fafa425795a4">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Equipe"/>
+    <rdf:rest rdf:nodeID="Na8ff0fb6204a46f3a4f408f919b5974c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd3710ac185f248c98e12db6cce6f9952">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#nom"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2d3ebc1de76047e597a2895e06d6ea29">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#MatchCoupe"/>
+    <rdf:rest rdf:nodeID="Na259bd0ce3ad4fcab4deb2b99a0467c1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf44dd54af3d5461d946d4f03b4ba3906">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Competition"/>
+    <rdf:rest rdf:nodeID="Nc8d674781776484ebad35f02c4690794"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N310d8fa09ce74b649a7d5be2e2df997c">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#estActive"/>
+    <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N84f14b0924554d679a07b73274e68ef0">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Suspension_1"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2969a27b4c4843bda1fd9fcdabec067c">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Poste_Milieu"/>
+    <rdf:rest rdf:nodeID="Ncb2d59d5efe3407699fc94cf5f7f7d97"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N373f28a85f594b02b8eedffcdb7530aa">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#seProduitDans"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/ontology/SoccerPlayer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd401d78edd8a4dcc8f1fedd234af5137">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#libellePoste"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne1bf9292a8504d95a2e9166b15256517">
+    <rdf:first rdf:nodeID="N310d8fa09ce74b649a7d5be2e2df997c"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N104172ed88424e828a3273b3a529d5d7">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#affecteJoueur"/>
+    <owl:someValuesFrom rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9ac129aee26e4c3e9d6b64c60741090e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#typeBlessure"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne58e282b6fe6479581b3d31492a82f19">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#equipeExterieure"/>
+    <owl:someValuesFrom rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Equipe"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#typeCompetition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Competition"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="fr">type de compétition</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#aPourConvoque">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match"/>
+    <rdfs:range rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur"/>
+    <rdfs:label xml:lang="fr">a pour convoqué</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbd2fecf98ade40b891894d7db8125d32">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Stade_1"/>
+    <rdf:rest rdf:nodeID="N32605c3a3e924c9e94d4c1763d49d954"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N072ce11138734e699e62f374dc92fad9">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur"/>
+    <rdf:rest rdf:nodeID="N9c961f28ebb041f687c79dfb8d14690d"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9bf85ba01557414190547b8f37b00524">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="Nfaec5f8e73d04fdfa2a364e56b5f47ee"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://schema.org/name">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne5b585f3d2724ee1bb3010ed4712e854">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#But"/>
+    <rdf:rest rdf:nodeID="Ncbaad699d18a49d18aade94a3a0e036b"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N92602f7f216c40d48fcbb7d998b3f0e4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N43f03bce61ee440788abf42f1eb1aa19"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N96fe62a8ebd549a8860cf8ba5e123afc">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#subitIndisponibilite"/>
+    <owl:someValuesFrom rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#IndisponibiliteActive"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6350a41e4ff84246b6a305f1d05b2002">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#appartientAEquipe"/>
+    <owl:someValuesFrom rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Equipe"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbd9ce324f8eb4d2282b4b884eb9c6e98">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N032cb832ebf146058f0e04a992dfc6e5"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N68a4c74922234cf1a3404cb637870951">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#EquipeJeune"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na8c475045d44405ea72e2f4ef6a3d544">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#estConvoquePour"/>
+    <owl:someValuesFrom rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#MatchOfficiel"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N838f85af2b7546b2aac57a288cf57c04">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#MatchCoupe"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Naff1adc268524eabaf48251183470f23">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="Ne5b585f3d2724ee1bb3010ed4712e854"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncda8f429d2244e7dbf3a00afac569735">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#faitPartieDe"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndc77156fbb7e4babb03c573687ad609f">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Poste_Gardien"/>
+    <rdf:rest rdf:nodeID="N7112b31c7eca443f927b3e1a27380798"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3488624b34754572b3f4f9b20e5dc460">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#ClubAdverse_1"/>
+    <rdf:rest rdf:nodeID="Nb91148d12b014721a71b3ca36be3ee24"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N22c4303164cb46609078e14448a22d20">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#saison"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N62b461cc98a9419aa1ca7ef1a2afcb52">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#paysClub"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na623c21426c840cf88aaf82994ab8334">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#EquipeJeune"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#nomCompetition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Competition"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="fr">nom de la compétition</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N207bebbb34564a1986a705739fac364b">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Stade"/>
+    <rdf:rest rdf:nodeID="Nf44dd54af3d5461d946d4f03b4ba3906"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nab8b5c33a589483b9c1c244b80d60f64">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Entraineur"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N855086f257874104b6aab2cdd2b57b60">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#CartonJaune_1"/>
+    <rdf:rest rdf:nodeID="N47f5eba2657e40f48468ad52613c979c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nea16f01a646c4f648bae8727eb8d39a2">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Joueur"/>
+    <rdf:rest rdf:nodeID="Nabe5672f10c34cb1862840866a67ed89"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9b185c8ab0e0419a8a1529812f8b0334">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#But_1"/>
+    <rdf:rest rdf:nodeID="N855086f257874104b6aab2cdd2b57b60"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0036cbc033cb42edb9910c28836feb07">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match_2"/>
+    <rdf:rest rdf:nodeID="N67a3ca3ab13f4a69907a42cdb9bfade2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.ummto.dz/ontologies/2026/jsk-football#equipeExterieure">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Match"/>
+    <rdfs:range rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Equipe"/>
+    <owl:inverseOf rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#joueALExterieur"/>
+    <rdfs:label xml:lang="fr">a pour équipe à l'extérieur</rdfs:label>
+    <rdfs:subPropertyOf rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#opposeEquipe"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/ontology/SoccerClub">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N96cd9eb339c342659dd8d29cf7b296da">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Competition_Championnat"/>
+    <rdf:rest rdf:nodeID="Nbbb552e31b30494881ffb7c843a9452e"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na8ff0fb6204a46f3a4f408f919b5974c">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Poste"/>
+    <rdf:rest rdf:nodeID="N207bebbb34564a1986a705739fac364b"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nabe5672f10c34cb1862840866a67ed89">
+    <rdf:first rdf:nodeID="N96fe62a8ebd549a8860cf8ba5e123afc"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://schema.org/StadiumOrArena">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N24f7ebc0a4344550bd86a883f6a224a0">
+    <rdf:first rdf:resource="http://www.ummto.dz/ontologies/2026/jsk-football#Blessure_Historique_1"/>
+    <rdf:rest rdf:nodeID="N84f14b0924554d679a07b73274e68ef0"/>
+  </rdf:Description>
+</rdf:RDF>

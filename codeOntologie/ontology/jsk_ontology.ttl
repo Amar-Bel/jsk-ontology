@@ -1,0 +1,1184 @@
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix jsk: <http://www.ummto.dz/ontologies/2026/jsk-football#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <http://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+schema:name a owl:DatatypeProperty .
+
+<http://www.ummto.dz/ontologies/2026/jsk-football> a owl:Ontology ;
+    rdfs:label "JS Kabylie (JSK) Football Club Ontology"@en,
+        "Ontologie du Club de Football JS Kabylie (JSK)"@fr ;
+    dcterms:contributor "Mme AIT YAKOUB" ;
+    dcterms:creator "Belhadj Amar & Tareb Djillali (M2 SII — UMMTO)" ;
+    dcterms:title "Ontologie du Club de Football JS Kabylie (JSK)"@fr ;
+    rdfs:comment "Ontologie OWL 2 DL (expressivité ALCHIN(D)) de gestion sportive et d'interconnexion Linked Open Data pour la Jeunesse Sportive de Kabylie."@fr ;
+    owl:versionInfo "2.0.0" .
+
+jsk:Buteur a owl:Class ;
+    rdfs:label "Goalscorer"@en,
+        "Buteur"@fr ;
+    rdfs:comment "Joueur ayant marqué au moins un but."@fr ;
+    rdfs:subClassOf jsk:Joueur ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( jsk:Joueur [ a owl:Restriction ;
+                        owl:onProperty jsk:aMarque ;
+                        owl:someValuesFrom jsk:But ] ) ] .
+
+jsk:JoueurEnConflitSelection a owl:Class ;
+    rdfs:label "Selection Conflict Player"@en,
+        "Joueur en conflit de sélection"@fr ;
+    rdfs:comment "Pré-alerte structurelle OWL 2 DL : joueur activement indisponible convoqué pour un match officiel ; la confirmation temporelle [dateDebutIndispo, dateFinIndispo] sur dateMatch est réalisée par SPARQL (CQ5)."@fr ;
+    rdfs:subClassOf jsk:JoueurIndisponible ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( jsk:JoueurIndisponible [ a owl:Restriction ;
+                        owl:onProperty jsk:estConvoquePour ;
+                        owl:someValuesFrom jsk:MatchOfficiel ] ) ] .
+
+jsk:participeAMatch a owl:ObjectProperty ;
+    rdfs:label "participe au match"@fr ;
+    rdfs:domain jsk:Joueur ;
+    rdfs:range jsk:Match ;
+    owl:inverseOf jsk:aPourParticipant .
+
+jsk:scoreDomicile a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "score domicile"@fr ;
+    rdfs:domain jsk:Match ;
+    rdfs:range xsd:integer .
+
+jsk:scoreExterieur a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "score extérieur"@fr ;
+    rdfs:domain jsk:Match ;
+    rdfs:range xsd:integer .
+
+skos:closeMatch a owl:AnnotationProperty .
+
+foaf:familyName a owl:DatatypeProperty .
+
+foaf:givenName a owl:DatatypeProperty .
+
+dbo:FootballMatch a owl:Class .
+
+dbo:SoccerClub a owl:Class .
+
+dbo:SoccerPlayer a owl:Class .
+
+schema:SportsTeam a owl:Class .
+
+schema:StadiumOrArena a owl:Class .
+
+jsk:Blessure_1 a jsk:Blessure,
+        owl:NamedIndividual ;
+    rdfs:label "Blessure musculaire d'Alexis Guendouz"@fr ;
+    jsk:affecteJoueur jsk:Joueur_2 ;
+    jsk:dateDebutIndispo "2026-03-02T00:00:00+00:00"^^xsd:dateTime ;
+    jsk:dateFinIndispo "2026-03-23T23:59:59+00:00"^^xsd:dateTime ;
+    jsk:estActive true ;
+    jsk:gravite "Modérée"^^xsd:string ;
+    jsk:statutDateFin "Estimee"^^xsd:string ;
+    jsk:statutSuivi "En soins"^^xsd:string ;
+    jsk:typeBlessure "Musculaire"^^xsd:string .
+
+jsk:Blessure_Historique_1 a jsk:Blessure,
+        owl:NamedIndividual ;
+    rdfs:label "Entorse cheville clôturée de Redouane Berkane"@fr ;
+    jsk:affecteJoueur jsk:Joueur_3 ;
+    jsk:dateDebutIndispo "2026-01-05T00:00:00+00:00"^^xsd:dateTime ;
+    jsk:dateFinIndispo "2026-01-15T23:59:59+00:00"^^xsd:dateTime ;
+    jsk:estActive false ;
+    jsk:gravite "Légère"^^xsd:string ;
+    jsk:statutDateFin "Confirmee"^^xsd:string ;
+    jsk:statutSuivi "Clôturée"^^xsd:string ;
+    jsk:typeBlessure "Entorse"^^xsd:string .
+
+jsk:But_1 a jsk:But,
+        owl:NamedIndividual ;
+    rdfs:label "But de Redouane Berkane (34e min)"@fr ;
+    jsk:estMarquePar jsk:Joueur_3 ;
+    jsk:minuteMatch 34 ;
+    jsk:seProduitDans jsk:Match_1 ;
+    jsk:typeBut "JeuCourant"^^xsd:string .
+
+jsk:CartonJaune_1 a jsk:Carton,
+        owl:NamedIndividual ;
+    rdfs:label "Carton jaune d'Arthur Bada (52e min)"@fr ;
+    jsk:couleurCarton "Jaune"^^xsd:string ;
+    jsk:estRecuPar jsk:Joueur_1 ;
+    jsk:minuteMatch 52 ;
+    jsk:seProduitDans jsk:Match_1 .
+
+jsk:CartonRouge_1 a jsk:Carton,
+        owl:NamedIndividual ;
+    rdfs:label "Carton rouge d'Arthur Bada (92e min)"@fr ;
+    jsk:couleurCarton "Rouge"^^xsd:string ;
+    jsk:estRecuPar jsk:Joueur_1 ;
+    jsk:minuteMatch 92 ;
+    jsk:seProduitDans jsk:Match_2 .
+
+jsk:ClubAdverse_1 a jsk:Club,
+        owl:NamedIndividual ;
+    rdfs:label "MC Alger"@fr ;
+    schema:name "MC Alger"^^xsd:string ;
+    jsk:couleurs "Rouge"^^xsd:string,
+        "Vert"^^xsd:string ;
+    jsk:nomClub "Mouloudia Club d'Alger"^^xsd:string ;
+    jsk:paysClub "Algérie"^^xsd:string ;
+    jsk:possedeEquipe jsk:EquipeSenior_MCA ;
+    owl:sameAs dbr:MC_Alger,
+        wd:Q1044640 .
+
+jsk:Entraineur_1 a jsk:Entraineur,
+        owl:NamedIndividual ;
+    rdfs:label "Karim Belhocine"@fr ;
+    jsk:dateNaissance "1978-04-02T00:00:00+00:00"^^xsd:dateTime ;
+    jsk:diplome "UEFA Pro"^^xsd:string ;
+    jsk:entraine jsk:EquipeSenior_JSK ;
+    jsk:nationalite "Algérienne"^^xsd:string,
+        "Française"^^xsd:string ;
+    jsk:nom "Belhocine"^^xsd:string ;
+    jsk:prenom "Karim"^^xsd:string ;
+    owl:sameAs dbr:Karim_Belhocine,
+        wd:Q2681117 ;
+    foaf:familyName "Belhocine"^^xsd:string ;
+    foaf:givenName "Karim"^^xsd:string .
+
+jsk:IndisponibiliteActive a owl:Class ;
+    rdfs:label "Active Unavailability"@en,
+        "Indisponibilité active"@fr ;
+    rdfs:comment "Indisponibilité marquée active à la date d'analyse (estActive = true), distincte du statut administratif (statutSuivi) et de la vérification d'intervalle sur un match donné."@fr ;
+    rdfs:subClassOf jsk:Indisponibilite ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( jsk:Indisponibilite [ a owl:Restriction ;
+                        owl:hasValue true ;
+                        owl:onProperty jsk:estActive ] ) ] .
+
+jsk:JSK a jsk:Club,
+        owl:NamedIndividual ;
+    rdfs:label "JS Kabylie"@fr ;
+    schema:name "JS Kabylie"^^xsd:string ;
+    jsk:couleurs "Jaune"^^xsd:string,
+        "Vert"^^xsd:string ;
+    jsk:nomClub "Jeunesse Sportive de Kabylie"^^xsd:string ;
+    jsk:paysClub "Algérie"^^xsd:string ;
+    jsk:possedeEquipe jsk:EquipeJeune_JSK,
+        jsk:EquipeSenior_JSK ;
+    owl:sameAs dbr:JS_Kabylie,
+        wd:Q862218 .
+
+jsk:Joueur_4 a jsk:Joueur,
+        owl:NamedIndividual ;
+    rdfs:label "Mohamed Amine Madani"@fr ;
+    jsk:appartientAEquipe jsk:EquipeSenior_JSK ;
+    jsk:dateNaissance "1992-03-20T00:00:00+00:00"^^xsd:dateTime ;
+    jsk:estConvoquePour jsk:Match_4 ;
+    jsk:joueAu jsk:Poste_Defenseur ;
+    jsk:nationalite "Algérienne"^^xsd:string ;
+    jsk:nom "Madani"^^xsd:string ;
+    jsk:numeroMaillot 5 ;
+    jsk:participeAMatch jsk:Match_1,
+        jsk:Match_2 ;
+    jsk:piedFort "Droit"^^xsd:string ;
+    jsk:prenom "Mohamed Amine"^^xsd:string ;
+    jsk:statutDisponibilite "Disponible"^^xsd:string ;
+    jsk:taille 187 ;
+    foaf:familyName "Madani"^^xsd:string ;
+    foaf:givenName "Mohamed Amine"^^xsd:string .
+
+jsk:MatchOfficiel a owl:Class ;
+    rdfs:label "Official Match"@en,
+        "Match officiel"@fr ;
+    rdfs:comment "Match de championnat ou de coupe."@fr ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty jsk:faitPartieDe ;
+            owl:someValuesFrom jsk:Competition ],
+        [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:faitPartieDe ],
+        jsk:Match ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:unionOf ( jsk:MatchChampionnat jsk:MatchCoupe ) ] .
+
+jsk:Match_3 a jsk:MatchAmical,
+        owl:NamedIndividual ;
+    rdfs:label "JSK 3-1 MCA (Amical)"@fr ;
+    jsk:dateMatch "2025-08-05T17:30:00+00:00"^^xsd:dateTime ;
+    jsk:equipeDomicile jsk:EquipeSenior_JSK ;
+    jsk:equipeExterieure jsk:EquipeSenior_MCA ;
+    jsk:saison "2025/2026"^^xsd:string ;
+    jsk:scoreDomicile 3 ;
+    jsk:scoreExterieur 1 ;
+    jsk:seJoueDans jsk:Stade_1 .
+
+jsk:Suspension_1 a jsk:Suspension,
+        owl:NamedIndividual ;
+    rdfs:label "Suspension disciplinaire d'Arthur Bada"@fr ;
+    jsk:affecteJoueur jsk:Joueur_1 ;
+    jsk:dateDebutIndispo "2026-03-08T00:00:00+00:00"^^xsd:dateTime ;
+    jsk:estActive true ;
+    jsk:nombreMatchsSuspension 2 ;
+    jsk:statutDateFin "Inconnue"^^xsd:string ;
+    jsk:statutSuivi "En cours"^^xsd:string .
+
+jsk:aPourConvoque a owl:ObjectProperty ;
+    rdfs:label "a pour convoqué"@fr ;
+    rdfs:domain jsk:Match ;
+    rdfs:range jsk:Joueur .
+
+jsk:aPourEvenement a owl:InverseFunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "a pour événement"@fr ;
+    rdfs:domain jsk:Match ;
+    rdfs:range jsk:EvenementDeMatch .
+
+jsk:aPourJoueur a owl:InverseFunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "a pour joueur"@fr ;
+    rdfs:domain jsk:Equipe ;
+    rdfs:range jsk:Joueur .
+
+jsk:aPourParticipant a owl:ObjectProperty ;
+    rdfs:label "a pour participant"@fr ;
+    rdfs:domain jsk:Match ;
+    rdfs:range jsk:Joueur .
+
+jsk:aRecuCarton a owl:InverseFunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "a reçu carton"@fr ;
+    rdfs:domain jsk:Joueur ;
+    rdfs:range jsk:Carton .
+
+jsk:accueilleMatch a owl:InverseFunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "accueille match"@fr ;
+    rdfs:domain jsk:Stade ;
+    rdfs:range jsk:Match .
+
+jsk:capacite a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "capacité"@fr ;
+    rdfs:domain jsk:Stade ;
+    rdfs:range xsd:integer .
+
+jsk:categorie a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "catégorie"@fr ;
+    rdfs:domain jsk:Equipe ;
+    rdfs:range xsd:string .
+
+jsk:codePoste a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "code du poste"@fr ;
+    rdfs:domain jsk:Poste ;
+    rdfs:range xsd:string .
+
+jsk:couleurCarton a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "couleur du carton"@fr ;
+    rdfs:domain jsk:Carton ;
+    rdfs:range xsd:string .
+
+jsk:couleurs a owl:DatatypeProperty ;
+    rdfs:label "couleurs du club"@fr ;
+    rdfs:domain jsk:Club ;
+    rdfs:range xsd:string .
+
+jsk:dateDebutIndispo a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "date de début d'indisponibilité"@fr ;
+    rdfs:comment "Date de début effective de la période d'indisponibilité (validité temporelle)."@fr ;
+    rdfs:domain jsk:Indisponibilite ;
+    rdfs:range xsd:dateTime .
+
+jsk:dateFinIndispo a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "date de fin d'indisponibilité"@fr ;
+    rdfs:comment "Date de fin calendaire (confirmée ou estimée selon statutDateFin) ; omise si la date de fin est inconnue (notamment pour une suspension en nombre de matchs sans calendrier complet)."@fr ;
+    rdfs:domain jsk:Indisponibilite ;
+    rdfs:range xsd:dateTime .
+
+jsk:dateMatch a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "date et heure du match"@fr ;
+    rdfs:domain jsk:Match ;
+    rdfs:range xsd:dateTime .
+
+jsk:dateNaissance a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "date de naissance"@fr ;
+    rdfs:domain jsk:Personne ;
+    rdfs:range xsd:dateTime .
+
+jsk:diplome a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "diplôme d'entraîneur"@fr ;
+    rdfs:domain jsk:Entraineur ;
+    rdfs:range xsd:string .
+
+jsk:division a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "division"@fr ;
+    rdfs:domain jsk:Equipe ;
+    rdfs:range xsd:string .
+
+jsk:entraine a owl:ObjectProperty ;
+    rdfs:label "entraîne"@fr ;
+    rdfs:domain jsk:Entraineur ;
+    rdfs:range jsk:Equipe ;
+    owl:inverseOf jsk:estEntraineePar .
+
+jsk:estConvoquePour a owl:ObjectProperty ;
+    rdfs:label "est convoqué pour"@fr ;
+    rdfs:domain jsk:Joueur ;
+    rdfs:range jsk:Match ;
+    owl:inverseOf jsk:aPourConvoque .
+
+jsk:estEntraineePar a owl:ObjectProperty ;
+    rdfs:label "est entraînée par"@fr ;
+    rdfs:domain jsk:Equipe ;
+    rdfs:range jsk:Entraineur .
+
+jsk:estOccupePar a owl:ObjectProperty ;
+    rdfs:label "est occupé par"@fr ;
+    rdfs:domain jsk:Poste ;
+    rdfs:range jsk:Joueur .
+
+jsk:gravite a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "gravité"@fr ;
+    rdfs:domain jsk:Blessure ;
+    rdfs:range xsd:string .
+
+jsk:inclutMatch a owl:InverseFunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "inclut match"@fr ;
+    rdfs:domain jsk:Competition ;
+    rdfs:range jsk:Match .
+
+jsk:joueADomicile a owl:InverseFunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "joue à domicile"@fr ;
+    rdfs:domain jsk:Equipe ;
+    rdfs:range jsk:Match ;
+    rdfs:subPropertyOf jsk:joue .
+
+jsk:joueALExterieur a owl:InverseFunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "joue à l'extérieur"@fr ;
+    rdfs:domain jsk:Equipe ;
+    rdfs:range jsk:Match ;
+    rdfs:subPropertyOf jsk:joue .
+
+jsk:joueAu a owl:ObjectProperty ;
+    rdfs:label "joue au poste"@fr ;
+    rdfs:domain jsk:Joueur ;
+    rdfs:range jsk:Poste ;
+    owl:inverseOf jsk:estOccupePar .
+
+jsk:libellePoste a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "libellé du poste"@fr ;
+    rdfs:domain jsk:Poste ;
+    rdfs:range xsd:string .
+
+jsk:minuteMatch a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "minute du match"@fr ;
+    rdfs:domain jsk:EvenementDeMatch ;
+    rdfs:range xsd:integer .
+
+jsk:nationalite a owl:DatatypeProperty ;
+    rdfs:label "nationalité"@fr ;
+    rdfs:domain jsk:Personne ;
+    rdfs:range xsd:string .
+
+jsk:nom a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "nom"@fr ;
+    rdfs:domain jsk:Personne ;
+    rdfs:range xsd:string .
+
+jsk:nomClub a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "nom du club"@fr ;
+    rdfs:domain jsk:Club ;
+    rdfs:range xsd:string .
+
+jsk:nomCompetition a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "nom de la compétition"@fr ;
+    rdfs:domain jsk:Competition ;
+    rdfs:range xsd:string .
+
+jsk:nomEquipe a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "nom d'équipe"@fr ;
+    rdfs:domain jsk:Equipe ;
+    rdfs:range xsd:string .
+
+jsk:nomStade a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "nom du stade"@fr ;
+    rdfs:domain jsk:Stade ;
+    rdfs:range xsd:string .
+
+jsk:nombreMatchsSuspension a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "nombre de matchs de suspension"@fr ;
+    rdfs:domain jsk:Suspension ;
+    rdfs:range xsd:integer .
+
+jsk:numeroMaillot a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "numéro de maillot"@fr ;
+    rdfs:domain jsk:Joueur ;
+    rdfs:range xsd:integer .
+
+jsk:paysClub a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "pays du club"@fr ;
+    rdfs:domain jsk:Club ;
+    rdfs:range xsd:string .
+
+jsk:piedFort a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "pied fort"@fr ;
+    rdfs:domain jsk:Joueur ;
+    rdfs:range xsd:string .
+
+jsk:possedeEquipe a owl:InverseFunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "possède équipe"@fr ;
+    rdfs:domain jsk:Club ;
+    rdfs:range jsk:Equipe ;
+    owl:inverseOf jsk:appartientAuClub .
+
+jsk:prenom a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "prénom"@fr ;
+    rdfs:domain jsk:Personne ;
+    rdfs:range xsd:string .
+
+jsk:saison a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "saison sportive"@fr ;
+    rdfs:domain jsk:Match ;
+    rdfs:range xsd:string .
+
+jsk:statutDateFin a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "statut de la date de fin"@fr ;
+    rdfs:comment "Nature de dateFinIndispo : Confirmee (clôture ou date certaine), Estimee (prévision médicale indicative) ou Inconnue (absence de dateFinIndispo)."@fr ;
+    rdfs:domain jsk:Indisponibilite ;
+    rdfs:range xsd:string .
+
+jsk:statutDisponibilite a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "statut de disponibilité"@fr ;
+    rdfs:domain jsk:Joueur ;
+    rdfs:range xsd:string .
+
+jsk:statutSuivi a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "statut de suivi"@fr ;
+    rdfs:comment "Statut administratif ou clinique de suivi (En soins, En cours, Clôturée), distinct de la validité temporelle d'intervalle."@fr ;
+    rdfs:domain jsk:Indisponibilite ;
+    rdfs:range xsd:string .
+
+jsk:taille a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "taille (cm)"@fr ;
+    rdfs:domain jsk:Joueur ;
+    rdfs:range xsd:integer .
+
+jsk:typeBlessure a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "type de blessure"@fr ;
+    rdfs:domain jsk:Blessure ;
+    rdfs:range xsd:string .
+
+jsk:typeBut a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "type de but"@fr ;
+    rdfs:domain jsk:But ;
+    rdfs:range xsd:string .
+
+jsk:typeCompetition a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "type de compétition"@fr ;
+    rdfs:domain jsk:Competition ;
+    rdfs:range xsd:string .
+
+jsk:ville a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "ville"@fr ;
+    rdfs:domain jsk:Stade ;
+    rdfs:range xsd:string .
+
+foaf:Person a owl:Class .
+
+jsk:Competition_Coupe a jsk:Competition,
+        owl:NamedIndividual ;
+    rdfs:label "Coupe d'Algérie"@fr ;
+    jsk:nomCompetition "Coupe d'Algérie"^^xsd:string ;
+    jsk:typeCompetition "Coupe nationale"^^xsd:string ;
+    owl:sameAs dbr:Algerian_Cup,
+        wd:Q2021582 .
+
+jsk:EquipeJeune_JSK a jsk:EquipeJeune,
+        owl:NamedIndividual ;
+    rdfs:label "JSK U21"@fr ;
+    schema:name "JS Kabylie U21"^^xsd:string ;
+    jsk:categorie "Jeune U21"^^xsd:string ;
+    jsk:division "Ligue 1 Mobilis U21"^^xsd:string ;
+    jsk:nomEquipe "JS Kabylie U21"^^xsd:string .
+
+jsk:JoueurIndisponible a owl:Class ;
+    rdfs:label "Unavailable Player"@en,
+        "Joueur indisponible"@fr ;
+    rdfs:comment "Joueur frappé par au moins une indisponibilité active à la date d'analyse (estActive = true)."@fr ;
+    rdfs:subClassOf jsk:Joueur ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( jsk:Joueur [ a owl:Restriction ;
+                        owl:onProperty jsk:subitIndisponibilite ;
+                        owl:someValuesFrom jsk:IndisponibiliteActive ] ) ] .
+
+jsk:Joueur_2 a jsk:Joueur,
+        owl:NamedIndividual ;
+    rdfs:label "Alexis Guendouz"@fr ;
+    jsk:appartientAEquipe jsk:EquipeSenior_JSK ;
+    jsk:dateNaissance "1996-01-26T00:00:00+00:00"^^xsd:dateTime ;
+    jsk:joueAu jsk:Poste_Gardien ;
+    jsk:nationalite "Algérienne"^^xsd:string,
+        "Française"^^xsd:string ;
+    jsk:nom "Guendouz"^^xsd:string ;
+    jsk:numeroMaillot 16 ;
+    jsk:participeAMatch jsk:Match_1,
+        jsk:Match_2 ;
+    jsk:piedFort "Droit"^^xsd:string ;
+    jsk:prenom "Alexis"^^xsd:string ;
+    jsk:statutDisponibilite "Blessé"^^xsd:string ;
+    jsk:taille 190 ;
+    owl:sameAs dbr:Alexis_Guendouz,
+        wd:Q97349137 ;
+    foaf:familyName "Guendouz"^^xsd:string ;
+    foaf:givenName "Alexis"^^xsd:string .
+
+jsk:Poste_Attaquant a jsk:Poste,
+        owl:NamedIndividual ;
+    rdfs:label "Attaquant"@fr ;
+    jsk:codePoste "ATT"^^xsd:string ;
+    jsk:libellePoste "Attaquant"^^xsd:string .
+
+jsk:Poste_Gardien a jsk:Poste,
+        owl:NamedIndividual ;
+    rdfs:label "Gardien de but"@fr ;
+    jsk:codePoste "GB"^^xsd:string ;
+    jsk:libellePoste "Gardien de but"^^xsd:string .
+
+jsk:Poste_Milieu a jsk:Poste,
+        owl:NamedIndividual ;
+    rdfs:label "Milieu de terrain"@fr ;
+    jsk:codePoste "MIL"^^xsd:string ;
+    jsk:libellePoste "Milieu de terrain"^^xsd:string .
+
+jsk:Stade_2 a jsk:Stade,
+        owl:NamedIndividual ;
+    rdfs:label "Stade du 5 Juillet"@fr ;
+    schema:name "Stade du 5-Juillet-1962"^^xsd:string ;
+    jsk:capacite 64200 ;
+    jsk:nomStade "Stade du 5-Juillet-1962"^^xsd:string ;
+    jsk:ville "Alger"^^xsd:string ;
+    owl:sameAs dbr:Stade_du_5_Juillet,
+        wd:Q1535159 .
+
+jsk:aMarque a owl:InverseFunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "a marqué"@fr ;
+    rdfs:domain jsk:Joueur ;
+    rdfs:range jsk:But .
+
+jsk:affecteJoueur a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "affecte joueur"@fr ;
+    rdfs:domain jsk:Indisponibilite ;
+    rdfs:range jsk:Joueur ;
+    owl:inverseOf jsk:subitIndisponibilite .
+
+jsk:appartientAEquipe a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "appartient à l'équipe"@fr ;
+    rdfs:domain jsk:Joueur ;
+    rdfs:range jsk:Equipe ;
+    owl:inverseOf jsk:aPourJoueur .
+
+jsk:equipeDomicile a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "a pour équipe à domicile"@fr ;
+    rdfs:domain jsk:Match ;
+    rdfs:range jsk:Equipe ;
+    rdfs:subPropertyOf jsk:opposeEquipe ;
+    owl:inverseOf jsk:joueADomicile ;
+    owl:propertyDisjointWith jsk:equipeExterieure .
+
+jsk:estActive a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "indisponibilité active"@fr ;
+    rdfs:comment "Indicateur booléen d'état actif à la date de référence (10 mars 2026) pour la classification OWL 2 DL IndisponibiliteActive ; ne remplace pas la comparaison temporelle avec dateMatch."@fr ;
+    rdfs:domain jsk:Indisponibilite ;
+    rdfs:range xsd:boolean .
+
+jsk:estMarquePar a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "est marqué par"@fr ;
+    rdfs:domain jsk:But ;
+    rdfs:range jsk:Joueur ;
+    owl:inverseOf jsk:aMarque .
+
+jsk:estRecuPar a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "est reçu par"@fr ;
+    rdfs:domain jsk:Carton ;
+    rdfs:range jsk:Joueur ;
+    owl:inverseOf jsk:aRecuCarton .
+
+jsk:faitPartieDe a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "fait partie de"@fr ;
+    rdfs:domain jsk:Match ;
+    rdfs:range jsk:Competition ;
+    owl:inverseOf jsk:inclutMatch .
+
+jsk:seJoueDans a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "se joue dans"@fr ;
+    rdfs:domain jsk:Match ;
+    rdfs:range jsk:Stade ;
+    owl:inverseOf jsk:accueilleMatch .
+
+jsk:seProduitDans a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "se produit dans"@fr ;
+    rdfs:domain jsk:EvenementDeMatch ;
+    rdfs:range jsk:Match ;
+    owl:inverseOf jsk:aPourEvenement .
+
+jsk:subitIndisponibilite a owl:InverseFunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "subit indisponibilité"@fr ;
+    rdfs:domain jsk:Joueur ;
+    rdfs:range jsk:Indisponibilite .
+
+jsk:Competition_Championnat a jsk:Competition,
+        owl:NamedIndividual ;
+    rdfs:label "Ligue 1 Mobilis"@fr ;
+    jsk:nomCompetition "Ligue 1 Mobilis"^^xsd:string ;
+    jsk:typeCompetition "Championnat"^^xsd:string ;
+    owl:sameAs dbr:Algerian_Ligue_Professionnelle_1,
+        wd:Q647746 .
+
+jsk:Joueur_3 a jsk:Joueur,
+        owl:NamedIndividual ;
+    rdfs:label "Redouane Berkane"@fr ;
+    jsk:appartientAEquipe jsk:EquipeSenior_JSK ;
+    jsk:dateNaissance "2003-07-07T00:00:00+00:00"^^xsd:dateTime ;
+    jsk:estConvoquePour jsk:Match_4 ;
+    jsk:joueAu jsk:Poste_Attaquant ;
+    jsk:nationalite "Algérienne"^^xsd:string ;
+    jsk:nom "Berkane"^^xsd:string ;
+    jsk:numeroMaillot 9 ;
+    jsk:participeAMatch jsk:Match_1,
+        jsk:Match_2 ;
+    jsk:piedFort "Droit"^^xsd:string ;
+    jsk:prenom "Redouane"^^xsd:string ;
+    jsk:statutDisponibilite "Disponible"^^xsd:string ;
+    jsk:taille 188 ;
+    foaf:familyName "Berkane"^^xsd:string ;
+    foaf:givenName "Redouane"^^xsd:string .
+
+jsk:Poste_Defenseur a jsk:Poste,
+        owl:NamedIndividual ;
+    rdfs:label "Défenseur"@fr ;
+    jsk:codePoste "DEF"^^xsd:string ;
+    jsk:libellePoste "Défenseur"^^xsd:string .
+
+jsk:appartientAuClub a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "appartient au club"@fr ;
+    rdfs:domain jsk:Equipe ;
+    rdfs:range jsk:Club .
+
+jsk:equipeExterieure a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "a pour équipe à l'extérieur"@fr ;
+    rdfs:domain jsk:Match ;
+    rdfs:range jsk:Equipe ;
+    rdfs:subPropertyOf jsk:opposeEquipe ;
+    owl:inverseOf jsk:joueALExterieur .
+
+jsk:joue a owl:ObjectProperty ;
+    rdfs:label "joue"@fr ;
+    rdfs:domain jsk:Equipe ;
+    rdfs:range jsk:Match .
+
+jsk:opposeEquipe a owl:ObjectProperty ;
+    rdfs:label "oppose équipe"@fr ;
+    rdfs:domain jsk:Match ;
+    rdfs:range jsk:Equipe ;
+    owl:inverseOf jsk:joue .
+
+jsk:EquipeJeune a owl:Class ;
+    rdfs:label "Youth Team"@en,
+        "Équipe Jeune"@fr ;
+    rdfs:comment "Équipe de formation ou réserve (U21)."@fr ;
+    rdfs:subClassOf jsk:Equipe .
+
+jsk:EquipeSenior a owl:Class ;
+    rdfs:label "Senior Team"@en,
+        "Équipe Senior"@fr ;
+    rdfs:comment "Équipe fanion évoluant en division professionnelle."@fr ;
+    rdfs:subClassOf jsk:Equipe ;
+    owl:disjointWith jsk:EquipeJeune .
+
+jsk:Joueur_1 a jsk:Joueur,
+        owl:NamedIndividual ;
+    rdfs:label "Arthur Bada"@fr ;
+    jsk:appartientAEquipe jsk:EquipeSenior_JSK ;
+    jsk:dateNaissance "2003-04-17T00:00:00+00:00"^^xsd:dateTime ;
+    jsk:estConvoquePour jsk:Match_4 ;
+    jsk:joueAu jsk:Poste_Defenseur,
+        jsk:Poste_Milieu ;
+    jsk:nationalite "Ivoirienne"^^xsd:string ;
+    jsk:nom "Bada"^^xsd:string ;
+    jsk:numeroMaillot 14 ;
+    jsk:participeAMatch jsk:Match_1,
+        jsk:Match_2 ;
+    jsk:piedFort "Droit"^^xsd:string ;
+    jsk:prenom "Arthur"^^xsd:string ;
+    jsk:statutDisponibilite "Suspendu"^^xsd:string ;
+    jsk:taille 184 ;
+    foaf:familyName "Bada"^^xsd:string ;
+    foaf:givenName "Arthur"^^xsd:string .
+
+jsk:Match_4 a jsk:MatchChampionnat,
+        owl:NamedIndividual ;
+    rdfs:label "JSK vs MCA (À venir)"@fr ;
+    jsk:dateMatch "2026-03-14T20:00:00+00:00"^^xsd:dateTime ;
+    jsk:equipeDomicile jsk:EquipeSenior_JSK ;
+    jsk:equipeExterieure jsk:EquipeSenior_MCA ;
+    jsk:faitPartieDe jsk:Competition_Championnat ;
+    jsk:saison "2025/2026"^^xsd:string ;
+    jsk:seJoueDans jsk:Stade_1 .
+
+jsk:Stade_1 a jsk:Stade,
+        owl:NamedIndividual ;
+    rdfs:label "Stade Hocine Aït Ahmed"@fr ;
+    schema:name "Stade Hocine Aït Ahmed"^^xsd:string ;
+    jsk:capacite 50766 ;
+    jsk:nomStade "Stade Hocine Aït Ahmed"^^xsd:string ;
+    jsk:ville "Tizi Ouzou"^^xsd:string ;
+    owl:sameAs wd:Q3495484 ;
+    skos:closeMatch dbr:Hocine_Aït_Ahmed_Stadium .
+
+jsk:MatchAmical a owl:Class ;
+    rdfs:label "Friendly Match"@en,
+        "Match amical"@fr ;
+    rdfs:comment "Rencontre de préparation hors compétition officielle."@fr ;
+    rdfs:subClassOf jsk:Match .
+
+jsk:MatchChampionnat a owl:Class ;
+    rdfs:label "League Match"@en,
+        "Match de championnat"@fr ;
+    rdfs:comment "Rencontre comptant pour le championnat."@fr ;
+    rdfs:subClassOf jsk:Match ;
+    owl:disjointWith jsk:MatchAmical,
+        jsk:MatchCoupe .
+
+jsk:MatchCoupe a owl:Class ;
+    rdfs:label "Cup Match"@en,
+        "Match de coupe"@fr ;
+    rdfs:comment "Rencontre à élimination directe en coupe nationale."@fr ;
+    rdfs:subClassOf jsk:Match ;
+    owl:disjointWith jsk:MatchAmical .
+
+jsk:Suspension a owl:Class ;
+    rdfs:label "Suspension"@en,
+        "Suspension"@fr ;
+    rdfs:comment "Indisponibilité disciplinaire privant de compétition."@fr ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:nombreMatchsSuspension ],
+        jsk:Indisponibilite .
+
+jsk:Blessure a owl:Class ;
+    rdfs:label "Injury"@en,
+        "Blessure"@fr ;
+    rdfs:comment "Indisponibilité médicale consécutive à une lésion physique."@fr ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:typeBlessure ],
+        [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:gravite ],
+        jsk:Indisponibilite ;
+    owl:disjointWith jsk:Suspension .
+
+jsk:But a owl:Class ;
+    rdfs:label "Goal"@en,
+        "But"@fr ;
+    rdfs:comment "But inscrit lors d'un match."@fr ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty jsk:estMarquePar ;
+            owl:someValuesFrom jsk:Joueur ],
+        [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:estMarquePar ],
+        [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:typeBut ],
+        jsk:EvenementDeMatch ;
+    owl:disjointWith jsk:Carton .
+
+jsk:Entraineur a owl:Class ;
+    rdfs:label "Coach"@en,
+        "Entraîneur"@fr ;
+    rdfs:comment "Technicien chargé de la direction sportive d'une équipe."@fr ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty jsk:entraine ;
+            owl:someValuesFrom jsk:Equipe ],
+        [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:diplome ],
+        jsk:Personne .
+
+jsk:EquipeSenior_MCA a jsk:EquipeSenior,
+        owl:NamedIndividual ;
+    rdfs:label "MC Alger Senior"@fr ;
+    schema:name "MC Alger Senior"^^xsd:string ;
+    jsk:categorie "Senior"^^xsd:string ;
+    jsk:division "Ligue 1 Mobilis"^^xsd:string ;
+    jsk:nomEquipe "MC Alger Senior"^^xsd:string .
+
+jsk:Match_2 a jsk:MatchCoupe,
+        owl:NamedIndividual ;
+    rdfs:label "JSK 1-0 MCA (Coupe d'Algérie)"@fr ;
+    jsk:dateMatch "2026-02-14T15:00:00+00:00"^^xsd:dateTime ;
+    jsk:equipeDomicile jsk:EquipeSenior_JSK ;
+    jsk:equipeExterieure jsk:EquipeSenior_MCA ;
+    jsk:faitPartieDe jsk:Competition_Coupe ;
+    jsk:saison "2025/2026"^^xsd:string ;
+    jsk:scoreDomicile 1 ;
+    jsk:scoreExterieur 0 ;
+    jsk:seJoueDans jsk:Stade_2 .
+
+jsk:Carton a owl:Class ;
+    rdfs:label "Card"@en,
+        "Carton"@fr ;
+    rdfs:comment "Sanction disciplinaire (jaune ou rouge) infligée en match."@fr ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:estRecuPar ],
+        [ a owl:Restriction ;
+            owl:onProperty jsk:estRecuPar ;
+            owl:someValuesFrom jsk:Joueur ],
+        [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:couleurCarton ],
+        jsk:EvenementDeMatch .
+
+jsk:Match_1 a jsk:MatchChampionnat,
+        owl:NamedIndividual ;
+    rdfs:label "JSK 2-1 MCA (Ligue 1)"@fr ;
+    jsk:dateMatch "2025-10-18T19:00:00+00:00"^^xsd:dateTime ;
+    jsk:equipeDomicile jsk:EquipeSenior_JSK ;
+    jsk:equipeExterieure jsk:EquipeSenior_MCA ;
+    jsk:faitPartieDe jsk:Competition_Championnat ;
+    jsk:saison "2025/2026"^^xsd:string ;
+    jsk:scoreDomicile 2 ;
+    jsk:scoreExterieur 1 ;
+    jsk:seJoueDans jsk:Stade_1 .
+
+jsk:Personne a owl:Class ;
+    rdfs:label "Person"@en,
+        "Personne"@fr ;
+    rdfs:comment "Individu intervenant dans l'activité du club."@fr ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:prenom ],
+        [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:dateNaissance ],
+        [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:nom ],
+        [ a owl:Restriction ;
+            owl:minCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:nationalite ],
+        owl:Thing,
+        foaf:Person ;
+    owl:disjointWith jsk:Competition,
+        jsk:Equipe,
+        jsk:EvenementDeMatch,
+        jsk:Indisponibilite,
+        jsk:Match,
+        jsk:Poste,
+        jsk:Stade .
+
+jsk:Club a owl:Class ;
+    rdfs:label "Club"@en,
+        "Club"@fr ;
+    rdfs:comment "Entité sportive morale affiliée aux compétitions officielles."@fr ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:paysClub ],
+        [ a owl:Restriction ;
+            owl:minCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:couleurs ],
+        [ a owl:Restriction ;
+            owl:onProperty jsk:possedeEquipe ;
+            owl:someValuesFrom jsk:Equipe ],
+        [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:nomClub ],
+        dbo:SoccerClub,
+        owl:Thing ;
+    owl:disjointWith jsk:Competition,
+        jsk:Equipe,
+        jsk:EvenementDeMatch,
+        jsk:Indisponibilite,
+        jsk:Match,
+        jsk:Personne,
+        jsk:Poste,
+        jsk:Stade .
+
+jsk:EquipeSenior_JSK a jsk:EquipeSenior,
+        owl:NamedIndividual ;
+    rdfs:label "JSK Senior"@fr ;
+    schema:name "JS Kabylie Senior"^^xsd:string ;
+    jsk:categorie "Senior"^^xsd:string ;
+    jsk:division "Ligue 1 Mobilis"^^xsd:string ;
+    jsk:nomEquipe "JS Kabylie Senior"^^xsd:string .
+
+jsk:Competition a owl:Class ;
+    rdfs:label "Competition"@en,
+        "Compétition"@fr ;
+    rdfs:comment "Épreuve officielle (Championnat ou Coupe)."@fr ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:typeCompetition ],
+        [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:nomCompetition ],
+        owl:Thing ;
+    owl:disjointWith jsk:EvenementDeMatch,
+        jsk:Indisponibilite,
+        jsk:Match .
+
+jsk:EvenementDeMatch a owl:Class ;
+    rdfs:label "Match Event"@en,
+        "Événement de match"@fr ;
+    rdfs:comment "Fait notable survenu pendant un match."@fr ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty jsk:seProduitDans ;
+            owl:someValuesFrom jsk:Match ],
+        [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:seProduitDans ],
+        [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:minuteMatch ],
+        owl:Thing ;
+    owl:disjointWith jsk:Indisponibilite .
+
+jsk:Poste a owl:Class ;
+    rdfs:label "Position"@en,
+        "Poste"@fr ;
+    rdfs:comment "Rôle tactique occupé sur le terrain (GB, DEF, MIL, ATT)."@fr ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:codePoste ],
+        [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:libellePoste ],
+        owl:Thing ;
+    owl:disjointWith jsk:Competition,
+        jsk:EvenementDeMatch,
+        jsk:Indisponibilite,
+        jsk:Match,
+        jsk:Stade .
+
+jsk:Stade a owl:Class ;
+    rdfs:label "Stadium"@en,
+        "Stade"@fr ;
+    rdfs:comment "Enceinte sportive accueillant les rencontres."@fr ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:capacite ],
+        [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:nomStade ],
+        [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:ville ],
+        schema:StadiumOrArena,
+        owl:Thing ;
+    owl:disjointWith jsk:Competition,
+        jsk:EvenementDeMatch,
+        jsk:Indisponibilite,
+        jsk:Match .
+
+jsk:Indisponibilite a owl:Class ;
+    rdfs:label "Unavailability"@en,
+        "Indisponibilité"@fr ;
+    rdfs:comment "Période durant laquelle un joueur est inapte."@fr ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty jsk:affecteJoueur ;
+            owl:someValuesFrom jsk:Joueur ],
+        [ a owl:Restriction ;
+            owl:maxCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:dateFinIndispo ],
+        [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:statutSuivi ],
+        [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:estActive ],
+        [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:dateDebutIndispo ],
+        [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:affecteJoueur ],
+        [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:statutDateFin ],
+        owl:Thing ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:unionOf ( jsk:Blessure jsk:Suspension ) ] .
+
+jsk:Equipe a owl:Class ;
+    rdfs:label "Team"@en,
+        "Équipe"@fr ;
+    rdfs:comment "Collectif sportif rattaché à un club (Seniors ou Jeunes)."@fr ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:appartientAuClub ],
+        [ a owl:Restriction ;
+            owl:onProperty jsk:appartientAuClub ;
+            owl:someValuesFrom jsk:Club ],
+        [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:nomEquipe ],
+        [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:categorie ],
+        [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:division ],
+        schema:SportsTeam,
+        owl:Thing ;
+    owl:disjointWith jsk:Competition,
+        jsk:EvenementDeMatch,
+        jsk:Indisponibilite,
+        jsk:Match,
+        jsk:Poste,
+        jsk:Stade ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:unionOf ( jsk:EquipeSenior jsk:EquipeJeune ) ] .
+
+jsk:Joueur a owl:Class ;
+    rdfs:label "Player"@en,
+        "Joueur"@fr ;
+    rdfs:comment "Footballeur licencié au sein d'une équipe."@fr ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:statutDisponibilite ],
+        [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:piedFort ],
+        [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:taille ],
+        [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:numeroMaillot ],
+        [ a owl:Restriction ;
+            owl:onProperty jsk:appartientAEquipe ;
+            owl:someValuesFrom jsk:Equipe ],
+        [ a owl:Restriction ;
+            owl:onProperty jsk:joueAu ;
+            owl:someValuesFrom jsk:Poste ],
+        [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:appartientAEquipe ],
+        dbo:SoccerPlayer,
+        jsk:Personne ;
+    owl:disjointWith jsk:Entraineur .
+
+jsk:Match a owl:Class ;
+    rdfs:label "Match"@en,
+        "Match"@fr ;
+    rdfs:comment "Rencontre de football entre deux équipes distinctes."@fr ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:saison ],
+        [ a owl:Restriction ;
+            owl:cardinality "2"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:opposeEquipe ],
+        [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:equipeExterieure ],
+        [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:dateMatch ],
+        [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:equipeDomicile ],
+        [ a owl:Restriction ;
+            owl:onProperty jsk:equipeDomicile ;
+            owl:someValuesFrom jsk:Equipe ],
+        [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty jsk:seJoueDans ],
+        [ a owl:Restriction ;
+            owl:onProperty jsk:seJoueDans ;
+            owl:someValuesFrom jsk:Stade ],
+        [ a owl:Restriction ;
+            owl:onProperty jsk:equipeExterieure ;
+            owl:someValuesFrom jsk:Equipe ],
+        dbo:FootballMatch,
+        owl:Thing ;
+    owl:disjointWith jsk:EvenementDeMatch,
+        jsk:Indisponibilite ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:unionOf ( jsk:MatchChampionnat jsk:MatchCoupe jsk:MatchAmical ) ] .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( jsk:Club jsk:Personne jsk:Equipe jsk:Poste jsk:Stade jsk:Competition jsk:Match jsk:EvenementDeMatch jsk:Indisponibilite ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( jsk:MatchChampionnat jsk:MatchCoupe jsk:MatchAmical ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( jsk:EquipeSenior jsk:EquipeJeune ) .
+
+[] a owl:AllDifferent ;
+    owl:distinctMembers ( jsk:JSK jsk:ClubAdverse_1 jsk:EquipeSenior_JSK jsk:EquipeJeune_JSK jsk:EquipeSenior_MCA jsk:Poste_Gardien jsk:Poste_Defenseur jsk:Poste_Milieu jsk:Poste_Attaquant jsk:Entraineur_1 jsk:Joueur_1 jsk:Joueur_2 jsk:Joueur_3 jsk:Joueur_4 jsk:Stade_1 jsk:Stade_2 jsk:Competition_Championnat jsk:Competition_Coupe jsk:Match_1 jsk:Match_2 jsk:Match_3 jsk:Match_4 jsk:But_1 jsk:CartonJaune_1 jsk:CartonRouge_1 jsk:Blessure_1 jsk:Blessure_Historique_1 jsk:Suspension_1 ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( jsk:But jsk:Carton ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( jsk:Joueur jsk:Entraineur ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( jsk:Blessure jsk:Suspension ) .
+
